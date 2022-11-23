@@ -1,1 +1,1 @@
-Welcome to the wiki of the [Automated Planning and Scheduling Community Group](https://www.w3.org/community/planning/)!
+Welcome to the [Automated Planning and Scheduling Community Group’s](https://www.w3.org/community/planning/) wiki area.
