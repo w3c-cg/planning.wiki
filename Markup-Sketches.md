@@ -1,12 +1,17 @@
 ```xml
 <domain xmlns="..." xmlns:ext="..." xml:base="..." version="0.1.5">
-  <head>...</head>
+  <head>
+    <import src="..." />
+  </head>
   <body>
     <types>
-      <type name="room" about="http://example.com/domain#room" type="application/rdf+xml">...</type>
+      <type name="room" about="http://example.com/domain#room">
+        <meta type="application/rdf+xml">...</meta>
+        <definition type="...">...</definition>
+      </type>
     </types>
     <predicates>
-      <predicate name="at-robby">...</predicate>
+      <predicate name="at-robby" parameters="1">...</predicate>
     </predicates>
     <operators>
       <operator name="move" onenter="move_onenter" ext:duration="move_duration">
