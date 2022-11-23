@@ -14,7 +14,8 @@
       <predicate name="at-robby" parameters="1" about="http://example.com/domain#at-robby">...</predicate>
     </predicates>
     <operators>
-      <operator name="move" parameters="2" about="http://example.com/domain#move" onenter="move_onenter" ext:duration="move_duration">
+      <operator name="move" parameters="2" about=http://example.com/domain#move
+                onenter="move_onenter" ext:duration="move_duration">
         <meta type="application/rdf+xml">...</meta>
         <parameters>
           <parameter name="from" />
