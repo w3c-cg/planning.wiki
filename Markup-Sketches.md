@@ -11,11 +11,11 @@
       </type>
     </types>
     <predicates>
-      <predicate name="at-robby" parameters="1">...</predicate>
+      <predicate name="at-robby" parameters="1" about="http://example.com/domain#at-robby">...</predicate>
     </predicates>
     <operators>
-      <operator name="move" onenter="move_onenter" ext:duration="move_duration">
-        <meta>...</meta>
+      <operator name="move" parameters="2" about="http://example.com/domain#move" onenter="move_onenter" ext:duration="move_duration">
+        <meta type="application/rdf+xml">...</meta>
         <parameters>
           <parameter name="from" />
           <parameter name="to" />
