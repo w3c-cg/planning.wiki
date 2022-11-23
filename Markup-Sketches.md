@@ -3,7 +3,7 @@
   <head>...</head>
   <body>
     <types>
-      <type name="room">...</type>
+      <type name="room" about="http://example.com/domain#room" type="application/rdf+xml">...</type>
     </types>
     <predicates>
       <predicate name="at-robby">...</predicate>
