@@ -1,89 +1,89 @@
-## 1959
-### General Problem Solver
+# 1959
+## General Problem Solver
 [General Problem Solver](https://en.wikipedia.org/wiki/General_Problem_Solver) (GPS) is a [computer program](https://en.wikipedia.org/wiki/Computer_program) created in 1959 by [Herbert A. Simon](https://en.wikipedia.org/wiki/Herbert_A._Simon), [J. C. Shaw](https://en.wikipedia.org/wiki/Cliff_Shaw), and [Allen Newell](https://en.wikipedia.org/wiki/Allen_Newell) ([RAND Corporation](https://en.wikipedia.org/wiki/RAND_Corporation)) intended to work as a universal problem [solver](https://en.wikipedia.org/wiki/Solver_(computer_science)) machine.
 
-## 1963
-### Situation Calculus
+# 1963
+## Situation Calculus
 The [situation calculus](https://en.wikipedia.org/wiki/Situation_calculus) is a [logic](https://en.wikipedia.org/wiki/Logic) formalism designed for representing and reasoning about dynamical domains. It was first introduced by [John McCarthy](https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)) in 1963.
 
-## 1971
-### Stanford Research Institute Problem Solver (STRIPS)
+# 1971
+## Stanford Research Institute Problem Solver (STRIPS)
 [The Stanford Research Institute Problem Solver](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver), known by its acronym STRIPS, is an [automated planner](https://en.wikipedia.org/wiki/Automated_planning) developed by [Richard Fikes](https://en.wikipedia.org/wiki/Richard_Fikes) and [Nils Nilsson](https://en.wikipedia.org/wiki/Nils_Nilsson_(researcher)) in 1971 at [SRI International](https://en.wikipedia.org/wiki/SRI_International).
 
-## 1987
-### Action Description Language (ADL)
+# 1987
+## Action Description Language (ADL)
 In [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence), [action description language](https://en.wikipedia.org/wiki/Action_description_language) (ADL) is an [automated planning and scheduling](https://en.wikipedia.org/wiki/Automated_planning_and_scheduling) system in particular for robots. It is considered an advancement of [STRIPS](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver). Edwin Pednault proposed this language in 1987. It is an example of an [action language](https://en.wikipedia.org/wiki/Action_language).
 
-## 1998
-### Planning Domain Definition Language (PDDL)
+# 1998
+## Planning Domain Definition Language (PDDL)
 The [Planning Domain Definition Language](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language) (PDDL) is an attempt to standardize [Artificial Intelligence (AI) planning](https://en.wikipedia.org/wiki/Automated_planning_and_scheduling) languages. It was first developed by [Drew McDermott](https://en.wikipedia.org/wiki/Drew_McDermott) and his colleagues in 1998 (inspired by [STRIPS](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver) and [ADL](https://en.wikipedia.org/wiki/Action_description_language) among others) mainly to make the 1998/2000 [International Planning Competition (IPC)](http://ipc.icaps-conference.org/) possible, and then evolved with each competition. The standardization provided by PDDL has the benefit of making research more reusable and easily comparable, though at the cost of some expressive power, compared to domain-specific systems.
 
-## 2000
-### Business Process Model and Notation 1.0 (BPMN 1.0)
+# 2000
+## Business Process Model and Notation 1.0 (BPMN 1.0)
 [Business Process Model and Notation](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) (BPMN) is a [graphical representation](https://en.wikipedia.org/wiki/Information_visualization) for specifying [business processes](https://en.wikipedia.org/wiki/Business_process) in a [business process model](https://en.wikipedia.org/wiki/Business_process_modeling).
 
-### Web Services Description Language 1.0 (WSDL 1.0)
+## Web Services Description Language 1.0 (WSDL 1.0)
 The [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language) (WSDL /ˈwɪz dəl/) is an [XML](https://en.wikipedia.org/wiki/XML)-based [interface description language](https://en.wikipedia.org/wiki/Interface_description_language) that is used for describing the functionality offered by a [web service](https://en.wikipedia.org/wiki/Web_service). The acronym is also used for any specific WSDL description of a web service (also referred to as a WSDL file), which provides a machine-readable description of how the service can be called, what parameters it expects, and what data structures it returns. Therefore, its purpose is roughly similar to that of a [type signature](https://en.wikipedia.org/wiki/Type_signature) in a programming language.
 
-## 2001
-### Web Services Description Language 1.1 (WSDL 1.1)
+# 2001
+## Web Services Description Language 1.1 (WSDL 1.1)
 The [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language) (WSDL /ˈwɪz dəl/) is an [XML](https://en.wikipedia.org/wiki/XML)-based [interface description language](https://en.wikipedia.org/wiki/Interface_description_language) that is used for describing the functionality offered by a [web service](https://en.wikipedia.org/wiki/Web_service). The acronym is also used for any specific WSDL description of a web service (also referred to as a WSDL file), which provides a machine-readable description of how the service can be called, what parameters it expects, and what data structures it returns. Therefore, its purpose is roughly similar to that of a [type signature](https://en.wikipedia.org/wiki/Type_signature) in a programming language.
 
-### Web Services Flow Language (WSFL)
+## Web Services Flow Language (WSFL)
 Web Services Flow Language 1.0 (WSFL) was an [XML](https://en.wikipedia.org/wiki/XML) programming language proposed by [IBM](https://en.wikipedia.org/wiki/IBM) in 2001 for describing [Web services](https://en.wikipedia.org/wiki/Web_service) compositions. Language considered two types of compositions. The first type was for describing business processes as a collection of web services and the second was for describing interactions between partners. WSFL was proposed to be layered on top of [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language).
 
-### XLANG
+## XLANG
 [XLANG](http://xml.coverpages.org/XLANG-C-200106.html).
 
-## 2002
-### New Domain Definition Language (NDDL)
+# 2002
+## New Domain Definition Language (NDDL)
 New Domain Definition Language (NDDL) is [NASA](https://en.wikipedia.org/wiki/NASA)'s response to PDDL from around 2002. Its representation differs from PDDL in several respects: 1) it uses a variable/value representation (timelines/activities) rather than a [propositional](https://en.wikipedia.org/wiki/Propositional_calculus)/[first-order logic](https://en.wikipedia.org/wiki/First-order_logic), and 2) there is no concept of states or actions, only of intervals (activities) and constraints between those activities. In this respect, models in NDDL look more like schemas for [SAT](https://en.wikipedia.org/wiki/Boolean_satisfiability_problem) encodings of planning problems rather than PDDL models. Because of the mentioned differences planning and execution of plans (e.g. during critical space missions) may be more robust when using NDDL, but the correspondence to standard planning-problem representations other than PDDL may be much less intuitive than in case of PDDL.
 
-### Planning Domain Definition Language 2.1 (PDDL 2.1)
+## Planning Domain Definition Language 2.1 (PDDL 2.1)
 This was the official language of the 3rd IPC in 2002. It introduced numeric [fluents](https://en.wikipedia.org/wiki/Fluent_(artificial_intelligence)) (e.g. to model non-binary resources such as fuel-level, time, energy, distance, weight, ...), plan-metrics (to allow quantitative evaluation of plans, and not just goal-driven, but utility-driven planning, i.e. optimization, metric-minimization/maximization), and durative/continuous actions (which could have variable, non-discrete length, conditions and effects). Eventually PDDL2.1 allowed the representation and solution of many more real-world problems than the original version of the language.
 
-## 2003
-### Business Process Execution Language 1.0 (BPEL 1.0)
+# 2003
+## Business Process Execution Language 1.0 (BPEL 1.0)
 The [Web Services Business Process Execution Language](https://en.wikipedia.org/wiki/Business_Process_Execution_Language) (WS-BPEL), commonly known as BPEL (Business Process Execution Language), is an [OASIS](https://en.wikipedia.org/wiki/OASIS_(organization)) standard executable language for specifying actions within [business processes](https://en.wikipedia.org/wiki/Business_process) with [web services](https://en.wikipedia.org/wiki/Web_service). Processes in BPEL export and import information by using web service interfaces exclusively.
 
-### Multi-agent Planning Language (MAPL)
+## Multi-agent Planning Language (MAPL)
 Multi-agent Planning Language (MAPL, pronounced "maple") is an extension of PDDL2.1 from around 2003. It is a quite serious modification of the original language. It introduces non-propositional state-variables (which may be n-ary: true, false, unknown, or anything else). It introduces a temporal model given with modal operators (before, after, etc.). Nonetheless in PDDL 3.0 a more thorough temporal model was given, which is also compatible with the original PDDL syntax (and it is just an optional addition). MAPL also introduces actions whose duration will be determined in runtime and explicit plan synchronization which is realized through [speech act](https://en.wikipedia.org/wiki/Speech_act)-based communication among agents. This assumption may be artificial, since agents executing concurrent plans shouldn't necessarily communicate to be able to function in a multi-agent environment. Finally, MAPL introduces events (endogenous and exogenous) for the sake of handling concurrency of actions. Thus events become part of plans explicitly, and are assigned to agents by a control function, which is also part of the plan.
 
-### Ontology with Polymorphic Types (OPT)
+## Ontology with Polymorphic Types (OPT)
 Ontology with Polymorphic Types (OPT) was a profound extension of PDDL2.1 by [Drew McDermott](https://en.wikipedia.org/wiki/Drew_McDermott) from around 2003–2005 (with some similarities to PDDL+). It was an attempt to create a general-purpose notation for creating ontologies, defined as formalized conceptual frameworks for planning domains about which planning applications are to reason. Its syntax was based on PDDL, but it had a much more elaborate type system, which allowed users to make use of higher-order constructs such as explicit [λ-expressions](https://en.wikipedia.org/wiki/Lambda_calculus) allowing for efficient [type inference](https://en.wikipedia.org/wiki/Type_inference) (i.e. not only domain objects had types (level 0 types), but also the functions/fluents defined above these objects had types in the form of arbitrary mappings (level 1 types), which could be generic, so their parameters (the domain and range of the generic mapping) could be defined with variables, which could have an even higher level type (level 2 type) not to speak of that the mappings could be arbitrary, i.e. the domain or range of a function (e.g. predicate, numeric fluent) could be any level 0/1/2 type. For example, functions could map from arbitrary functions to arbitrary functions...). OPT was basically intended to be (almost) upwardly compatible with PDDL 2.1. The notation for processes and durative actions was borrowed mainly from PDDL+ and PDDL 2.1, but beyond that OPT offered many other significant extensions (e.g. data-structures, non-Boolean fluents, return-values for actions, links between actions, hierarchical action expansion, hierarchy of domain definitions, the use of [namespaces](https://en.wikipedia.org/wiki/XML_namespace) for compatibility with the [semantic web](https://en.wikipedia.org/wiki/Semantic_Web)).
 
-## 2004
-### Planning Domain Definition Language 2.2 (PDDL 2.2)
+# 2004
+## Planning Domain Definition Language 2.2 (PDDL 2.2)
 This was the official language of the deterministic track of the 4th IPC in 2004. It introduced derived predicates (to model the dependency of given facts from other facts, e.g. if A is reachable from B, and B is reachable from C, then A is reachable from C (transitivity)), and timed initial literals (to model exogenous events occurring at given time independently from plan-execution). Eventually PDDL 2.2 extended the language with a few important elements, but wasn't a radical evolution compared to PDDL 2.1 after PDDL 1.2.
 
-### Probabilistic Planning Domain Definition Language (PPDDL 1.0)
+## Probabilistic Planning Domain Definition Language (PPDDL 1.0)
 Probabilistic PDDL 1.0 (PPDDL) was the official language of the probabilistic track of the [4th](http://www.cs.rutgers.edu/~mlittman/topics/ipc04-pt) and [5th](http://ldc.usb.ve/~bonet/ipc5) IPC in 2004 and 2006 respectively. It extended PDDL 2.1 with probabilistic effects (discrete, general probability distributions over possible effects of an action), reward fluents (for incrementing or decrementing the total reward of a plan in the effects of the actions), goal rewards (for rewarding a state-trajectory, which incorporates at least one goal-state), and goal-achieved fluents (which were true, if the state-trajectory incorporated at least one goal-state). Eventually these changes allowed PPDDL 1.0 to realize [Markov Decision Process (MDP)](https://en.wikipedia.org/wiki/Markov_decision_process) planning, where there may be uncertainty in the state-transitions, but the environment is fully observable for the planner/agent.
 
-## 2006
-### Planning Domain Definition Language 3.0 (PDDL 3.0)
+# 2006
+## Planning Domain Definition Language 3.0 (PDDL 3.0)
 This was the official language of the deterministic track of the [5th](http://zeus.ing.unibs.it/ipc-5) IPC in 2006. It introduced state-trajectory constraints (hard-constraints in form of [modal-logic](https://en.wikipedia.org/wiki/Modal_logic) expressions, which should be true for the state-trajectory produced during the execution of a plan, which is a solution of the given planning problem) and preferences (soft-constraints in form of logical expressions, similar to hard-constraints, but their satisfaction wasn't necessary, although it could be incorporated into the plan-metric e.g. to maximize the number of satisfied preferences, or to just measure the quality of a plan) to enable [preference-based planning](https://en.wikipedia.org/wiki/Preference-based_planning). Eventually PDDL 3.0 updated the expressiveness of the language to be able to cope with recent, important developments in planning.
 
-### Abstract Plan Preparation Language (APPL)
+## Abstract Plan Preparation Language (APPL)
 Abstract Plan Preparation Language (APPL) is a newer variant of NDDL from 2006, which is more abstract than most existing planning languages such as PDDL or NDDL. The goal of this language was to simplify the formal analysis and specification of planning problems that are intended for safety-critical applications such as power management or automated rendezvous in future manned spacecraft. APPL used the same concepts as NDDL with the extension of actions, and also some other concepts, but still its expressive power is much less than PDDL's (in hope of staying robust and formally verifiable).
 
-## 2007
-### Business Process Execution Language 2.0 (BPEL 2.0)
+# 2007
+## Business Process Execution Language 2.0 (BPEL 2.0)
 The [Web Services Business Process Execution Language](https://en.wikipedia.org/wiki/Business_Process_Execution_Language) (WS-BPEL), commonly known as BPEL (Business Process Execution Language), is an [OASIS](https://en.wikipedia.org/wiki/OASIS_(organization)) standard executable language for specifying actions within [business processes](https://en.wikipedia.org/wiki/Business_process) with [web services](https://en.wikipedia.org/wiki/Web_service). Processes in BPEL export and import information by using web service interfaces exclusively.
 
-### Web Services Description Language 2.0 (WSDL 2.0)
+## Web Services Description Language 2.0 (WSDL 2.0)
 WSDL 2.0 became a W3C recommendation in June 2007. The changes are the following: added further semantics to the description language, removed message constructs, operator overloading not supported, `PortType`s renamed to interfaces, and ports renamed to endpoints.
 
-## 2008
-### Planning Domain Definition Language 3.1 (PDDL 3.1)
+# 2008
+## Planning Domain Definition Language 3.1 (PDDL 3.1)
 This was the official language of the deterministic track of the [6th](http://icaps-conference.org/ipc2008/) and [7th](http://www.plg.inf.uc3m.es/ipc2011-deterministic) IPC in 2008 and 2011 respectively. It introduced object-fluents (i.e. functions' range now could be not only numerical (integer or real), but it could be any object-type also). Thus PDDL 3.1 adapted the language even more to modern expectations with a syntactically seemingly small, but semantically quite significant change in expressiveness.
 
-## 2011
-### Business Process Model and Notation 2.0 (BPMN 2.0)
+# 2011
+## Business Process Model and Notation 2.0 (BPMN 2.0)
 [Business Process Model and Notation](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) (BPMN) is a [graphical representation](https://en.wikipedia.org/wiki/Information_visualization) for specifying [business processes](https://en.wikipedia.org/wiki/Business_process) in a [business process model](https://en.wikipedia.org/wiki/Business_process_modeling).
 
-### Relational Dynamic influence Diagram Language (RDDL)
+## Relational Dynamic influence Diagram Language (RDDL)
 Relational Dynamic influence Diagram Language (RDDL) was the official language of the uncertainty track of the [7th](http://users.cecs.anu.edu.au/~ssanner/IPPC_2011/) IPC in 2011. Conceptually it is based on PPDDL 1.0 and PDDL 3.0, but practically it is a completely different language both syntactically and semantically. The introduction of partial observability is one of the most important changes in RDDL compared to PPDDL 1.0. It allows efficient description of [Markov Decision Processes (MDPs)](https://en.wikipedia.org/wiki/Markov_decision_process) and [Partially Observable Markov Decision Processes (POMDPs)](https://en.wikipedia.org/wiki/Partially_observable_Markov_decision_process) by representing everything (state-fluents, observations, actions, ...) with variables. This way RDDL departs from PDDL significantly. Grounded RDDL corresponds to [Dynamic Bayesian Networks (DBNs)](https://en.wikipedia.org/wiki/Dynamic_Bayesian_network) similarly to PPDDL1.0, but RDDL is more expressive than PPDDL 1.0.
 
-## 2012
-### Multi-agent Planning Domain Definition Language
+# 2012
+## Multi-agent Planning Domain Definition Language
 Multi-agent PDDL (MA-PDDL) is a minimalistic, modular extension of [PDDL 3.1](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language#PDDL3.1) introduced in 2012 (i.e. a new `:multi-agent requirement`) that allows planning by and for multiple agents. The addition is compatible with all the features of [PDDL 3.1](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language#PDDL3.1) and addresses most of the issues of [MAPL](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language#MAPL). It adds the possibility to distinguish between the possibly different actions of different agents (i.e. different capabilities). Similarly different agents may have different goals and/or metrics. The preconditions of actions now may directly refer to concurrent actions (e.g. the actions of other agents) and thus actions with interacting effects can be represented in a general, flexible way (e.g. suppose that at least 2 agents are needed to execute a lift action to lift a heavy table into the air, or otherwise the table would remain on the ground (this is an example of constructive synergy, but destructive synergy can be also easily represented in MA-PDDL). Moreover, as kind of syntactic sugar, a simple mechanism for the inheritance and polymorphism of actions, goals and metrics was also introduced in MA-PDDL (assuming `:typing` is declared). Since [PDDL 3.1](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language#PDDL3.1) assumes that the environment is deterministic and fully observable, the same holds for MA-PDDL, i.e. every agent can access the value of every state fluent at every time-instant and observe every previously executed action of each agent, and also the concurrent actions of agents unambiguously determine the next state of the environment. This was improved later by the addition of partial-observability and probabilistic effects (again, in form of two new modular requirements, `:partial-observability` and `:probabilistic-effects`, respectively, the latter being inspired by [PPDDL 1.0](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language#PPDDL), and both being compatible with all the previous features of the language, including `:multi-agent`).
