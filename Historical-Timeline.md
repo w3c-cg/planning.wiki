@@ -19,11 +19,15 @@ In [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligen
 The [Planning Domain Definition Language](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language) (PDDL) is an attempt to standardize [Artificial Intelligence (AI) planning](https://en.wikipedia.org/wiki/Automated_planning_and_scheduling) languages. It was first developed by [Drew McDermott](https://en.wikipedia.org/wiki/Drew_McDermott) and his colleagues in 1998 (inspired by [STRIPS](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver) and [ADL](https://en.wikipedia.org/wiki/Action_description_language) among others) mainly to make the 1998/2000 [International Planning Competition (IPC)](http://ipc.icaps-conference.org/) possible, and then evolved with each competition. The standardization provided by PDDL has the benefit of making research more reusable and easily comparable, though at the cost of some expressive power, compared to domain-specific systems.
 
 ## 2000
+### Business Process Model and Notation 1.0 (BPMN 1.0)
+[Business Process Model and Notation](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) (BPMN) is a [graphical representation](https://en.wikipedia.org/wiki/Information_visualization) for specifying [business processes](https://en.wikipedia.org/wiki/Business_process) in a [business process model](https://en.wikipedia.org/wiki/Business_process_modeling).
+
 ### Web Services Description Language 1.0 (WSDL 1.0)
 The [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language) (WSDL /ˈwɪz dəl/) is an [XML](https://en.wikipedia.org/wiki/XML)-based [interface description language](https://en.wikipedia.org/wiki/Interface_description_language) that is used for describing the functionality offered by a [web service](https://en.wikipedia.org/wiki/Web_service). The acronym is also used for any specific WSDL description of a web service (also referred to as a WSDL file), which provides a machine-readable description of how the service can be called, what parameters it expects, and what data structures it returns. Therefore, its purpose is roughly similar to that of a [type signature](https://en.wikipedia.org/wiki/Type_signature) in a programming language.
 
 ## 2001
 ### Web Services Description Language 1.1 (WSDL 1.1)
+The [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language) (WSDL /ˈwɪz dəl/) is an [XML](https://en.wikipedia.org/wiki/XML)-based [interface description language](https://en.wikipedia.org/wiki/Interface_description_language) that is used for describing the functionality offered by a [web service](https://en.wikipedia.org/wiki/Web_service). The acronym is also used for any specific WSDL description of a web service (also referred to as a WSDL file), which provides a machine-readable description of how the service can be called, what parameters it expects, and what data structures it returns. Therefore, its purpose is roughly similar to that of a [type signature](https://en.wikipedia.org/wiki/Type_signature) in a programming language.
 
 ### Web Services Flow Language (WSFL)
 Web Services Flow Language 1.0 (WSFL) was an [XML](https://en.wikipedia.org/wiki/XML) programming language proposed by [IBM](https://en.wikipedia.org/wiki/IBM) in 2001 for describing [Web services](https://en.wikipedia.org/wiki/Web_service) compositions. Language considered two types of compositions. The first type was for describing business processes as a collection of web services and the second was for describing interactions between partners. WSFL was proposed to be layered on top of [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language).
@@ -32,14 +36,14 @@ Web Services Flow Language 1.0 (WSFL) was an [XML](https://en.wikipedia.org/wiki
 [XLANG](http://xml.coverpages.org/XLANG-C-200106.html).
 
 ## 2002
-### Planning Domain Definition Language 2.1 (PDDL 2.1)
-This was the official language of the 3rd IPC in 2002. It introduced numeric [fluents](https://en.wikipedia.org/wiki/Fluent_(artificial_intelligence)) (e.g. to model non-binary resources such as fuel-level, time, energy, distance, weight, ...), plan-metrics (to allow quantitative evaluation of plans, and not just goal-driven, but utility-driven planning, i.e. optimization, metric-minimization/maximization), and durative/continuous actions (which could have variable, non-discrete length, conditions and effects). Eventually PDDL2.1 allowed the representation and solution of many more real-world problems than the original version of the language.
-
 ### New Domain Definition Language (NDDL)
 New Domain Definition Language (NDDL) is [NASA](https://en.wikipedia.org/wiki/NASA)'s response to PDDL from around 2002. Its representation differs from PDDL in several respects: 1) it uses a variable/value representation (timelines/activities) rather than a [propositional](https://en.wikipedia.org/wiki/Propositional_calculus)/[first-order logic](https://en.wikipedia.org/wiki/First-order_logic), and 2) there is no concept of states or actions, only of intervals (activities) and constraints between those activities. In this respect, models in NDDL look more like schemas for [SAT](https://en.wikipedia.org/wiki/Boolean_satisfiability_problem) encodings of planning problems rather than PDDL models. Because of the mentioned differences planning and execution of plans (e.g. during critical space missions) may be more robust when using NDDL, but the correspondence to standard planning-problem representations other than PDDL may be much less intuitive than in case of PDDL.
 
+### Planning Domain Definition Language 2.1 (PDDL 2.1)
+This was the official language of the 3rd IPC in 2002. It introduced numeric [fluents](https://en.wikipedia.org/wiki/Fluent_(artificial_intelligence)) (e.g. to model non-binary resources such as fuel-level, time, energy, distance, weight, ...), plan-metrics (to allow quantitative evaluation of plans, and not just goal-driven, but utility-driven planning, i.e. optimization, metric-minimization/maximization), and durative/continuous actions (which could have variable, non-discrete length, conditions and effects). Eventually PDDL2.1 allowed the representation and solution of many more real-world problems than the original version of the language.
+
 ## 2003
-### Business Process Execution Language (BPEL)
+### Business Process Execution Language 1.0 (BPEL 1.0)
 The [Web Services Business Process Execution Language](https://en.wikipedia.org/wiki/Business_Process_Execution_Language) (WS-BPEL), commonly known as BPEL (Business Process Execution Language), is an [OASIS](https://en.wikipedia.org/wiki/OASIS_(organization)) standard executable language for specifying actions within [business processes](https://en.wikipedia.org/wiki/Business_process) with [web services](https://en.wikipedia.org/wiki/Web_service). Processes in BPEL export and import information by using web service interfaces exclusively.
 
 ### Multi-agent Planning Language (MAPL)
@@ -64,6 +68,7 @@ Abstract Plan Preparation Language (APPL) is a newer variant of NDDL from 2006, 
 
 ## 2007
 ### Business Process Execution Language 2.0 (BPEL 2.0)
+The [Web Services Business Process Execution Language](https://en.wikipedia.org/wiki/Business_Process_Execution_Language) (WS-BPEL), commonly known as BPEL (Business Process Execution Language), is an [OASIS](https://en.wikipedia.org/wiki/OASIS_(organization)) standard executable language for specifying actions within [business processes](https://en.wikipedia.org/wiki/Business_process) with [web services](https://en.wikipedia.org/wiki/Web_service). Processes in BPEL export and import information by using web service interfaces exclusively.
 
 ### Web Services Description Language 2.0 (WSDL 2.0)
 WSDL 2.0 became a W3C recommendation in June 2007. The changes are the following: added further semantics to the description language, removed message constructs, operator overloading not supported, `PortType`s renamed to interfaces, and ports renamed to endpoints.
@@ -73,6 +78,9 @@ WSDL 2.0 became a W3C recommendation in June 2007. The changes are the following
 This was the official language of the deterministic track of the [6th](http://icaps-conference.org/ipc2008/) and [7th](http://www.plg.inf.uc3m.es/ipc2011-deterministic) IPC in 2008 and 2011 respectively. It introduced object-fluents (i.e. functions' range now could be not only numerical (integer or real), but it could be any object-type also). Thus PDDL 3.1 adapted the language even more to modern expectations with a syntactically seemingly small, but semantically quite significant change in expressiveness.
 
 ## 2011
+### Business Process Model and Notation 2.0 (BPMN 2.0)
+[Business Process Model and Notation](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) (BPMN) is a [graphical representation](https://en.wikipedia.org/wiki/Information_visualization) for specifying [business processes](https://en.wikipedia.org/wiki/Business_process) in a [business process model](https://en.wikipedia.org/wiki/Business_process_modeling).
+
 ### Relational Dynamic influence Diagram Language (RDDL)
 Relational Dynamic influence Diagram Language (RDDL) was the official language of the uncertainty track of the [7th](http://users.cecs.anu.edu.au/~ssanner/IPPC_2011/) IPC in 2011. Conceptually it is based on PPDDL 1.0 and PDDL 3.0, but practically it is a completely different language both syntactically and semantically. The introduction of partial observability is one of the most important changes in RDDL compared to PPDDL 1.0. It allows efficient description of [Markov Decision Processes (MDPs)](https://en.wikipedia.org/wiki/Markov_decision_process) and [Partially Observable Markov Decision Processes (POMDPs)](https://en.wikipedia.org/wiki/Partially_observable_Markov_decision_process) by representing everything (state-fluents, observations, actions, ...) with variables. This way RDDL departs from PDDL significantly. Grounded RDDL corresponds to [Dynamic Bayesian Networks (DBNs)](https://en.wikipedia.org/wiki/Dynamic_Bayesian_network) similarly to PPDDL1.0, but RDDL is more expressive than PPDDL 1.0.
 
