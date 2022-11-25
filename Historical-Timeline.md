@@ -25,6 +25,12 @@ The [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Servic
 ## 2001
 ### Web Services Description Language 1.1 (WSDL 1.1)
 
+### Web Services Flow Language (WSFL)
+Web Services Flow Language 1.0 (WSFL) was an [XML](https://en.wikipedia.org/wiki/XML) programming language proposed by [IBM](https://en.wikipedia.org/wiki/IBM) in 2001 for describing [Web services](https://en.wikipedia.org/wiki/Web_service) compositions. Language considered two types of compositions. The first type was for describing business processes as a collection of web services and the second was for describing interactions between partners. WSFL was proposed to be layered on top of [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language).
+
+### XLANG
+[XLANG](http://xml.coverpages.org/XLANG-C-200106.html).
+
 ## 2002
 ### Planning Domain Definition Language 2.1 (PDDL 2.1)
 This was the official language of the 3rd IPC in 2002. It introduced numeric [fluents](https://en.wikipedia.org/wiki/Fluent_(artificial_intelligence)) (e.g. to model non-binary resources such as fuel-level, time, energy, distance, weight, ...), plan-metrics (to allow quantitative evaluation of plans, and not just goal-driven, but utility-driven planning, i.e. optimization, metric-minimization/maximization), and durative/continuous actions (which could have variable, non-discrete length, conditions and effects). Eventually PDDL2.1 allowed the representation and solution of many more real-world problems than the original version of the language.
@@ -57,6 +63,8 @@ This was the official language of the deterministic track of the [5th](http://ze
 Abstract Plan Preparation Language (APPL) is a newer variant of NDDL from 2006, which is more abstract than most existing planning languages such as PDDL or NDDL. The goal of this language was to simplify the formal analysis and specification of planning problems that are intended for safety-critical applications such as power management or automated rendezvous in future manned spacecraft. APPL used the same concepts as NDDL with the extension of actions, and also some other concepts, but still its expressive power is much less than PDDL's (in hope of staying robust and formally verifiable).
 
 ## 2007
+### Business Process Execution Language 2.0 (BPEL 2.0)
+
 ### Web Services Description Language 2.0 (WSDL 2.0)
 WSDL 2.0 became a W3C recommendation in June 2007. The changes are the following: added further semantics to the description language, removed message constructs, operator overloading not supported, `PortType`s renamed to interfaces, and ports renamed to endpoints.
 
