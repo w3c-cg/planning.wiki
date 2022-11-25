@@ -90,7 +90,7 @@ Probabilistic PDDL 1.0 (PPDDL) was the official language of the probabilistic tr
 
 # 2005
 ### Web Service Semantics (WSDL-S)
-"The current WSDL standard operates at the syntactic level and lacks the semantic expressivity needed to represent the requirements and capabilities of Web Services. Semantics can improve software reuse and discovery, significantly facilitate composition of Web services and enable integration of legacy applications as part of business process integration. The Web Service Semantics document defines a mechanism to associate semantic annotations with Web services that are described using Web Service Description Language (WSDL)."
+"The current WSDL standard operates at the syntactic level and lacks the semantic expressivity needed to represent the requirements and capabilities of Web Services. Semantics can improve software reuse and discovery, significantly facilitate composition of Web services and enable integration of legacy applications as part of business process integration. The Web Service Semantics document defines a mechanism to associate semantic annotations with Web services that are described using Web Service Description Language (WSDL)." [WSDL-S](https://www.w3.org/Submission/WSDL-S/) provides a methodology for annotating WSDL operations with [metadata](https://www.w3.org/Submission/WSDL-S/#S41), [preconditions](https://www.w3.org/Submission/WSDL-S/#S43), and [effects](https://www.w3.org/Submission/WSDL-S/#S44).
 
 # 2006
 ### Abstract Plan Preparation Language (APPL)
