@@ -25,6 +25,10 @@ The original hierarchical task network, partial-order planner - used as the basi
 ### O-Plan
 An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". Plan representation based on the <I-N-OVA> model. Runnable as a web service. Written in Common Lisp with User Interface and Web Service elements in Java.
 
+# 1986
+### Event Calculus
+The [event calculus](https://en.wikipedia.org/wiki/Event_calculus) is a [logical](https://en.wikipedia.org/wiki/Logic) language for representing and reasoning about events and their effects first presented by [Robert Kowalski](https://en.wikipedia.org/wiki/Robert_Kowalski) and Marek Sergot in 1986. It was extended by [Murray Shanahan](https://en.wikipedia.org/wiki/Murray_Shanahan) and Rob Miller in the 1990s. Similar to other languages for reasoning about change, the event calculus represents the effects of actions on [fluents](https://en.wikipedia.org/wiki/Fluent_(artificial_intelligence)). However, [events](https://en.wikipedia.org/wiki/Event_(computing)) can also be external to the system. In the event calculus, one can specify the value of fluents at some given time points, the events that take place at given time points, and their effects.
+
 # 1987
 ### Action Description Language (ADL)
 In [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence), [action description language](https://en.wikipedia.org/wiki/Action_description_language) (ADL) is an [automated planning and scheduling](https://en.wikipedia.org/wiki/Automated_planning_and_scheduling) system in particular for robots. It is considered an advancement of [STRIPS](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver). Edwin Pednault proposed this language in 1987. It is an example of an [action language](https://en.wikipedia.org/wiki/Action_language).
