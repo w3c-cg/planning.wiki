@@ -66,7 +66,7 @@ JavaScript is a [high-level](https://en.wikipedia.org/wiki/High-level_programmin
 
 # 1997
 ### Ontology Inference Layer (OIL)
-[Ontology Inference Layer](https://en.wikipedia.org/wiki/Ontology_Inference_Layer) originated in Europe starting in 1997.
+[Ontology Inference Layer](https://en.wikipedia.org/wiki/Ontology_Inference_Layer) originated in Europe starting in 1997. OIL was developed by [Dieter Fensel](https://en.wikipedia.org/wiki/Dieter_Fensel), [Frank van Harmelen](https://en.wikipedia.org/wiki/Frank_van_Harmelen) ([Vrije Universiteit](https://en.wikipedia.org/wiki/Vrije_Universiteit), [Amsterdam](https://en.wikipedia.org/wiki/Amsterdam)) and [Ian Horrocks](https://en.wikipedia.org/wiki/Ian_Horrocks) ([University of Manchester](https://en.wikipedia.org/wiki/University_of_Manchester)) as part of the [IST](https://en.wikipedia.org/wiki/Information_Society_Technologies) OntoKnowledge project.
 
 # 1998
 ### Extensible Markup Language (XML)
@@ -106,6 +106,13 @@ Web Services Flow Language 1.0 (WSFL) was an [XML](https://en.wikipedia.org/wiki
 [XLANG](http://xml.coverpages.org/XLANG-C-200106.html).
 
 # 2002
+### DARPA Agent Markup Language + Ontology Inference Layer (DAML+OIL)
+The 2002 submission of the DAML+OIL language to the [World Wide Web Consortium](https://en.wikipedia.org/wiki/World_Wide_Web_Consortium) (W3C) captures the work done by DAML contractors and the [EU](https://en.wikipedia.org/wiki/European_Union)/[U.S.](https://en.wikipedia.org/wiki/United_States) ad hoc Joint Committee on Agent Markup Languages. This submission was the starting point for the language (later called [OWL](https://en.wikipedia.org/wiki/Web_Ontology_Language)) to be developed by W3C's web ontology [working group](https://en.wikipedia.org/wiki/Working_group), WebOnt.
+
+DAML+OIL was a syntax, layered on [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework) and [XML](https://en.wikipedia.org/wiki/XML), that could be used to describe sets of facts making up an [ontology](https://en.wikipedia.org/wiki/Ontology_(computer_science)).
+
+DAML+OIL had its roots in three main languages - [DAML](https://en.wikipedia.org/wiki/DARPA_Agent_Markup_Language), [OIL](https://en.wikipedia.org/wiki/Ontology_Inference_Layer), and [SHOE](https://en.wikipedia.org/wiki/Simple_HTML_Ontology_Extensions), an earlier US research project.
+
 ### New Domain Definition Language (NDDL)
 New Domain Definition Language (NDDL) is [NASA](https://en.wikipedia.org/wiki/NASA)'s response to PDDL from around 2002. Its representation differs from PDDL in several respects: 1) it uses a variable/value representation (timelines/activities) rather than a [propositional](https://en.wikipedia.org/wiki/Propositional_calculus)/[first-order logic](https://en.wikipedia.org/wiki/First-order_logic), and 2) there is no concept of states or actions, only of intervals (activities) and constraints between those activities. In this respect, models in NDDL look more like schemas for [SAT](https://en.wikipedia.org/wiki/Boolean_satisfiability_problem) encodings of planning problems rather than PDDL models. Because of the mentioned differences planning and execution of plans (e.g. during critical space missions) may be more robust when using NDDL, but the correspondence to standard planning-problem representations other than PDDL may be much less intuitive than in case of PDDL.
 
