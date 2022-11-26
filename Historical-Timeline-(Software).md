@@ -7,7 +7,7 @@
 [The Stanford Research Institute Problem Solver](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver), known by its acronym STRIPS, is an [automated planner](https://en.wikipedia.org/wiki/Automated_planning) developed by [Richard Fikes](https://en.wikipedia.org/wiki/Richard_Fikes) and [Nils Nilsson](https://en.wikipedia.org/wiki/Nils_Nilsson_(researcher)) in 1971 at [SRI International](https://en.wikipedia.org/wiki/SRI_International).
 
 ### Traverser
-Traverser (also called Graph Traverser 4 - GT4) was created by [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate) during 1971-1972 in an undergraduate student project in Computer Studies at the University of Lancaster. It built on the work of Donald Michie and his colleagues at the Department of Machine Intelligence and Perception at the University of Edinburgh. Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
+Traverser (also called Graph Traverser 4 - GT4) was created by [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate) during 1971-1972 in an undergraduate student project in Computer Studies at the University of Lancaster. It built on the work of Donald Michie and his colleagues at the Department of Machine Intelligence and Perception at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
 
 # 1972
 ### Interplan
