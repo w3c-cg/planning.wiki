@@ -92,6 +92,9 @@ RDF was adopted as a W3C recommendation in 1999. The RDF 1.0 specification was p
 ### I-X/I-Plan
 A portable cross-platform Java-based planning and collaboration support environment. Aid to multi-agent cooperative work and external services use. Plan representation based on the <I-N-C-A> conceptual model. Written in Java.
 
+### Notation3 (N3)
+[Notation3](https://en.wikipedia.org/wiki/Notation3), or N3 as it is more commonly known, is a shorthand non-[XML](https://en.wikipedia.org/wiki/XML) serialization of [Resource Description Framework](https://en.wikipedia.org/wiki/Resource_Description_Framework) models, designed with human-readability in mind: N3 is much more compact and readable than XML RDF notation. The format is being developed by [Tim Berners-Lee](https://en.wikipedia.org/wiki/Tim_Berners-Lee) and others from the [Semantic Web](https://en.wikipedia.org/wiki/Semantic_Web) community.
+
 ### Web Services Description Language (WSDL 1.0)
 The [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language) (WSDL /ˈwɪz dəl/) is an [XML](https://en.wikipedia.org/wiki/XML)-based [interface description language](https://en.wikipedia.org/wiki/Interface_description_language) that is used for describing the functionality offered by a [web service](https://en.wikipedia.org/wiki/Web_service). The acronym is also used for any specific WSDL description of a web service (also referred to as a WSDL file), which provides a machine-readable description of how the service can be called, what parameters it expects, and what data structures it returns. Therefore, its purpose is roughly similar to that of a [type signature](https://en.wikipedia.org/wiki/Type_signature) in a programming language.
 
@@ -167,9 +170,6 @@ The [Web Services Business Process Execution Language](https://en.wikipedia.org/
 WSDL 2.0 became a W3C recommendation in June 2007. The changes are the following: added further semantics to the description language, removed message constructs, operator overloading not supported, `PortType`s renamed to interfaces, and ports renamed to endpoints.
 
 # 2008
-### Notation3 (N3)
-[Notation3](https://en.wikipedia.org/wiki/Notation3), or N3 as it is more commonly known, is a shorthand non-[XML](https://en.wikipedia.org/wiki/XML) serialization of [Resource Description Framework](https://en.wikipedia.org/wiki/Resource_Description_Framework) models, designed with human-readability in mind: N3 is much more compact and readable than XML RDF notation. The format is being developed by [Tim Berners-Lee](https://en.wikipedia.org/wiki/Tim_Berners-Lee) and others from the [Semantic Web](https://en.wikipedia.org/wiki/Semantic_Web) community. A formalization of the logic underlying N3 was published by Berners-Lee and others in 2008.
-
 ### Planning Domain Definition Language 3.1 (PDDL 3.1)
 This was the official language of the deterministic track of the [6th](http://icaps-conference.org/ipc2008/) and [7th](http://www.plg.inf.uc3m.es/ipc2011-deterministic) IPC in 2008 and 2011 respectively. It introduced object-fluents (i.e. functions' range now could be not only numerical (integer or real), but it could be any object-type also). Thus PDDL 3.1 adapted the language even more to modern expectations with a syntactically seemingly small, but semantically quite significant change in expressiveness.
 
