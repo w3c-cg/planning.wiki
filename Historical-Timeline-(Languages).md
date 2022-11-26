@@ -89,7 +89,7 @@ ECMAScript is commonly used for [client-side scripting](https://en.wikipedia.org
 
 # 1998
 ### C++
-The [C++ programming language](https://en.wikipedia.org/wiki/C%2B%2B) was initially standardized in 1998 as ISO/IEC 14882:1998, which was then amended by the [C++03](https://en.wikipedia.org/wiki/C%2B%2B03), [C++11](https://en.wikipedia.org/wiki/C%2B%2B11), [C++14](https://en.wikipedia.org/wiki/C%2B%2B14), and [C++17](https://en.wikipedia.org/wiki/C%2B%2B17) standards. The current [C++20](https://en.wikipedia.org/wiki/C%2B%2B20) standard supersedes these with new features and an enlarged [standard library](https://en.wikipedia.org/wiki/C%2B%2B_Standard_library). Before the initial standardization in 1998, C++ was developed by [Bjarne Stroustrup](https://en.wikipedia.org/wiki/Bjarne_Stroustrup) at [Bell Labs](https://en.wikipedia.org/wiki/Bell_Labs) since 1979 as an extension of the [C language](https://en.wikipedia.org/wiki/C_(programming_language)). He wanted an efficient and flexible language similar to C that also provided [high-level features](https://en.wikipedia.org/wiki/High-level_programming_language) for program organization. Since 2012, C++ has been on a three-year release schedule with [C++23](https://en.wikipedia.org/wiki/C%2B%2B23) as the next planned standard.
+The [C++ programming language](https://en.wikipedia.org/wiki/C%2B%2B) was initially standardized in 1998 as ISO/IEC 14882:1998.
 
 ### ECMAScript (2nd Edition)
 Editorial changes keep the specification fully aligned with ISO/IEC 16262 international standard.
@@ -158,6 +158,9 @@ This was the official language of the 3rd IPC in 2002. It introduced numeric [fl
 ### Business Process Execution Language (BPEL 1.0)
 The [Web Services Business Process Execution Language](https://en.wikipedia.org/wiki/Business_Process_Execution_Language) (WS-BPEL), commonly known as BPEL (Business Process Execution Language), is an [OASIS](https://en.wikipedia.org/wiki/OASIS_(organization)) standard executable language for specifying actions within [business processes](https://en.wikipedia.org/wiki/Business_process) with [web services](https://en.wikipedia.org/wiki/Web_service). Processes in BPEL export and import information by using web service interfaces exclusively.
 
+### C++ (03)
+[C++03](https://en.wikipedia.org/wiki/C%2B%2B03) is a version of the [ISO](https://en.wikipedia.org/wiki/International_Organization_for_Standardization)/[IEC](https://en.wikipedia.org/wiki/International_Electrotechnical_Commission) 14882 standard for the [C++](https://en.wikipedia.org/wiki/C%2B%2B) programming language. It is defined by two [standards organizations](https://en.wikipedia.org/wiki/Standards_organization), the [International Organization for Standardization](https://en.wikipedia.org/wiki/International_Organization_for_Standardization) (ISO) and the [International Electrotechnical Commission](https://en.wikipedia.org/wiki/International_Electrotechnical_Commission) (IEC), in standard ISO/IEC 14882:2003.
+
 ### Multi-agent Planning Language (MAPL)
 Multi-agent Planning Language (MAPL, pronounced "maple") is an extension of PDDL 2.1 from around 2003. It is a quite serious modification of the original language. It introduces non-propositional state-variables (which may be n-ary: true, false, unknown, or anything else). It introduces a temporal model given with modal operators (before, after, etc.). Nonetheless in PDDL 3.0 a more thorough temporal model was given, which is also compatible with the original PDDL syntax (and it is just an optional addition). MAPL also introduces actions whose duration will be determined in runtime and explicit plan synchronization which is realized through [speech act](https://en.wikipedia.org/wiki/Speech_act)-based communication among agents. This assumption may be artificial, since agents executing concurrent plans shouldn't necessarily communicate to be able to function in a multi-agent environment. Finally, MAPL introduces events (endogenous and exogenous) for the sake of handling concurrency of actions. Thus events become part of plans explicitly, and are assigned to agents by a control function, which is also part of the plan.
 
@@ -218,6 +221,9 @@ Adds "strict mode", a subset intended to provide more thorough error checking an
 ### Business Process Model and Notation (BPMN 2.0)
 [Business Process Model and Notation](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) (BPMN) is a [graphical representation](https://en.wikipedia.org/wiki/Information_visualization) for specifying [business processes](https://en.wikipedia.org/wiki/Business_process) in a [business process model](https://en.wikipedia.org/wiki/Business_process_modeling).
 
+### C++ (11)
+[C++11](https://en.wikipedia.org/wiki/C%2B%2B11) is a version of the [ISO](https://en.wikipedia.org/wiki/International_Organization_for_Standardization)/[IEC](https://en.wikipedia.org/wiki/International_Electrotechnical_Commission) 14882 standard for the [C++](https://en.wikipedia.org/wiki/C%2B%2B) programming language.
+
 ### ECMAScript (5.1 Edition)
 This edition 5.1 of the ECMAScript standard is fully aligned with the third edition of the international standard ISO/IEC 16262:2011.
 
@@ -231,6 +237,10 @@ Multi-agent PDDL (MA-PDDL) is a minimalistic, modular extension of [PDDL 3.1](ht
 ### TypeScript (Version 0.8)
 [TypeScript](https://en.wikipedia.org/wiki/TypeScript) is a [free and open source](https://en.wikipedia.org/wiki/Free_and_open_source) [programming language](https://en.wikipedia.org/wiki/Programming_language) developed and maintained by [Microsoft](https://en.wikipedia.org/wiki/Microsoft). It is a strict syntactical [superset](https://en.wikipedia.org/wiki/Superset) of [JavaScript](https://en.wikipedia.org/wiki/JavaScript) and adds optional [static typing](https://en.wikipedia.org/wiki/Static_typing) to the language. It is designed for the development of large applications and [transpiles](https://en.wikipedia.org/wiki/Source-to-source_compiler) to JavaScript. As it is a superset of JavaScript, existing JavaScript programs are also valid TypeScript programs.
 
+# 2014
+### C++ (14)
+[C++14](https://en.wikipedia.org/wiki/C%2B%2B14) is a version of the [ISO](https://en.wikipedia.org/wiki/International_Organization_for_Standardization)/[IEC](https://en.wikipedia.org/wiki/International_Electrotechnical_Commission) 14882 standard for the [C++](https://en.wikipedia.org/wiki/C%2B%2B) programming language. C++14 was published as ISO/IEC 14882:2014 in December 2014.
+
 # 2015
 ### ECMAScript (6th Edition)
 The 6th edition, ECMAScript 6 (ES6) and later renamed to ECMAScript 2015, was finalized in June 2015. This update adds significant new syntax for writing complex applications, including class declarations (`class Foo { ... }`), ES6 modules like `import * as moduleName from "..."; export const Foo`, but defines them semantically in the same terms as ECMAScript 5 strict mode. Other new features include iterators and `for...of` loops, [Python](https://en.wikipedia.org/wiki/Python_(programming_language))-style generators, arrow function expression (`() => {...}`), `let` keyword for local declarations, `const` keyword for constant local declarations, binary data, typed arrays, new collections (maps, sets and `WeakMap`), [promises](https://en.wikipedia.org/wiki/Futures_and_promises), number and math enhancements, reflection, proxies (metaprogramming for virtual objects and wrappers) and [template literals](https://en.wikipedia.org/wiki/String_interpolation#JavaScript) using backticks (`` ` ``) for multi-line strings without [escape characters](https://en.wikipedia.org/wiki/Escape_character). The complete list is extensive. As the first "ECMAScript Harmony" specification, it is also known as "ES6 Harmony".
@@ -242,6 +252,9 @@ The 7th edition, or ECMAScript 2016, was finalized in June 2016. Its features in
 The exponentiation operator is equivalent to `Math.pow`, but provides a simpler syntax similar to languages like Python, F#, Perl, and Ruby. `async` / `await` was hailed as an easier way to use promises and develop asynchronous code.
 
 # 2017
+### C++ (17)
+[C++17](https://en.wikipedia.org/wiki/C%2B%2B17) is a version of the [ISO](https://en.wikipedia.org/wiki/International_Organization_for_Standardization)/[IEC](https://en.wikipedia.org/wiki/International_Electrotechnical_Commission) 14882 standard for the [C++](https://en.wikipedia.org/wiki/C%2B%2B) programming language.
+
 ### ECMAScript (8th Edition)
 The 8th edition, or ECMAScript 2017, was finalized in June 2017. Its features include the `Object.values`, `Object.entries` and `Object.getOwnPropertyDescriptors` functions for easy manipulation of Objects, `async` / `await` constructions which use generators and promises, and additional features for concurrency and [atomics](https://en.wikipedia.org/wiki/Linearizability).
 
@@ -258,6 +271,9 @@ The 10th edition, or ECMAScript 2019, was published in June 2019. Added features
 Another notable change is that so-called catch binding became optional.
 
 # 2020
+### C++ (20)
+[C++20](https://en.wikipedia.org/wiki/C%2B%2B20) is a version of the [ISO](https://en.wikipedia.org/wiki/International_Organization_for_Standardization)/[IEC](https://en.wikipedia.org/wiki/International_Electrotechnical_Commission) 14882 standard for the [C++](https://en.wikipedia.org/wiki/C%2B%2B) programming language.
+
 ### ECMAScript (11th Edition)
 The 11th edition, or ECMAScript 2020, was published in June 2020. In addition to new functions, this version introduces a `BigInt` primitive type for arbitrary-sized integers, the [nullish coalescing operator](https://en.wikipedia.org/wiki/Null_coalescing_operator), and the [globalThis object](https://en.wikipedia.org/wiki/JavaScript_syntax#Declaration_and_assignment).
 
@@ -272,3 +288,7 @@ The 12th edition, ECMAScript 2021, was published in June 2021. This version intr
 # 2022
 ### ECMAScript (13th Edition)
 The 13th edition, ECMAScript 2022, was published in June 2022. This version introduces top-level `await`, allowing the keyword to be used at the top level of modules; new class elements: public and private instance fields, public and private static fields, private instance methods and accessors, and private static methods and accessors; static blocks inside classes, to perform per-class evaluation initialization; the `#x in obj` syntax, to test for presence of private fields on objects; [regular expression](https://en.wikipedia.org/wiki/Regular_expression) match indices via the `/d` flag, which provides start and end indices for matched substrings; the cause property on `Error` objects, which can be used to record a causation chain in errors; the at method for `String`s, `Array`s, and `TypedArray`s, which allows relative indexing; and `Object.hasOwn`, a convenient alternative to `Object.prototype.hasOwnProperty`.
+
+# 2023
+### C++ (23)
+[C++23](https://en.wikipedia.org/wiki/C%2B%2B23) is the informal name for the next version of the [ISO](https://en.wikipedia.org/wiki/International_Organization_for_Standardization)/[IEC](https://en.wikipedia.org/wiki/International_Electrotechnical_Commission) 14882 standard for the [C++](https://en.wikipedia.org/wiki/C%2B%2B) programming language.
