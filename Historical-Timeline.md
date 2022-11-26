@@ -1,0 +1,1 @@
+There are now two timelines: [a timeline of languages](https://github.com/w3c-cg/planning/wiki/Historical-Timeline-(Languages)) and [a timeline of software systems](https://github.com/w3c-cg/planning/wiki/Historical-Timeline-(Software)).
