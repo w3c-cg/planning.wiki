@@ -37,9 +37,17 @@ The language was developed and implemented in Marseille, France, in 1972 by [Ala
 ### C with Classes
 In 1979, [Bjarne Stroustrup](https://en.wikipedia.org/wiki/Bjarne_Stroustrup), a Danish [computer scientist](https://en.wikipedia.org/wiki/Computer_scientist), began work on "C with [Classes](https://en.wikipedia.org/wiki/Class_(computer_programming))", the predecessor to C++. The motivation for creating a new language originated from Stroustrup's experience in programming for his PhD thesis. Stroustrup found that [Simula](https://en.wikipedia.org/wiki/Simula) had features that were very helpful for large software development, but the language was too slow for practical use, while [BCPL](https://en.wikipedia.org/wiki/BCPL) was fast but too low-level to be suitable for large software development. When Stroustrup started working in [AT&T Bell Labs](https://en.wikipedia.org/wiki/AT%26T_Bell_Labs), he had the problem of analyzing the [UNIX](https://en.wikipedia.org/wiki/Unix) [kernel](https://en.wikipedia.org/wiki/Kernel_(operating_system)) with respect to [distributed computing](https://en.wikipedia.org/wiki/Distributed_computing). Remembering his PhD experience, Stroustrup set out to enhance the [C](https://en.wikipedia.org/wiki/C_(programming_language)) language with [Simula](https://en.wikipedia.org/wiki/Simula)-like features. C was chosen because it was general-purpose, fast, portable and widely used. As well as C and Simula's influences, other languages also influenced this new language, including [ALGOL 68](https://en.wikipedia.org/wiki/ALGOL_68), [Ada](https://en.wikipedia.org/wiki/Ada_(programming_language)), [CLU](https://en.wikipedia.org/wiki/CLU_(programming_language)) and [ML](https://en.wikipedia.org/wiki/ML_(programming_language)).
 
+# 1982
+## C++
+In 1982, [Bjorne Stroustrup](https://en.wikipedia.org/wiki/Bjarne_Stroustrup) started to develop a successor to C with Classes, which he named "C++" (`++` being the [increment operator](https://en.wikipedia.org/wiki/Increment_operator) in C) after going through several other names. New features were added, including [virtual functions](https://en.wikipedia.org/wiki/Virtual_function), function name and [operator overloading](https://en.wikipedia.org/wiki/Operator_overloading), [references](https://en.wikipedia.org/wiki/Reference_(C%2B%2B)), constants, type-safe free-store memory allocation (`new`/`delete`), improved type checking, and BCPL style single-line comments with two forward slashes (`//`). Furthermore, Stroustrup developed a new, standalone compiler for C++, [Cfront](https://en.wikipedia.org/wiki/Cfront).
+
 # 1983
 ### Interval Calculus
 [Interval Calculus](https://en.wikipedia.org/wiki/Allen%27s_interval_algebra), the first widely used formalization of temporal events, is invented by [James F. Allen](https://en.wikipedia.org/wiki/James_F._Allen_(computer_scientist)).
+
+# 1985
+### C++
+In 1985, the first edition of [The C++ Programming Language](https://en.wikipedia.org/wiki/The_C%2B%2B_Programming_Language) was released, which became the definitive reference for the language, as there was not yet an official standard. The first commercial implementation of C++ was released in October of the same year.
 
 # 1986
 ### Event Calculus
@@ -48,6 +56,14 @@ The [event calculus](https://en.wikipedia.org/wiki/Event_calculus) is a [logical
 # 1987
 ### Action Description Language (ADL)
 In [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence), [action description language](https://en.wikipedia.org/wiki/Action_description_language) (ADL) is an [automated planning and scheduling](https://en.wikipedia.org/wiki/Automated_planning_and_scheduling) system in particular for robots. It is considered an advancement of [STRIPS](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver). Edwin Pednault proposed this language in 1987. It is an example of an [action language](https://en.wikipedia.org/wiki/Action_language).
+
+# 1989
+### C++
+In 1989, C++ 2.0 was released. New features in 2.0 included multiple inheritance, abstract classes, static member functions, [const member functions](https://en.wikipedia.org/wiki/Const_correctness), and protected members.
+
+# 1990
+### C++
+In 1990, _The Annotated C++ Reference Manual_ was published. This work became the basis for the future standard in 1998. Later feature additions included [templates](https://en.wikipedia.org/wiki/Template_(programming)), [exceptions](https://en.wikipedia.org/wiki/Exception_handling), [namespaces](https://en.wikipedia.org/wiki/Namespaces), new [casts](https://en.wikipedia.org/wiki/Cast_(computer_science)), and a [Boolean type](https://en.wikipedia.org/wiki/Boolean_datatype).
 
 # 1995
 ### Java
