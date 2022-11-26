@@ -252,6 +252,10 @@ Multi-agent PDDL (MA-PDDL) is a minimalistic, modular extension of [PDDL 3.1](ht
 ### TypeScript (Version 0.8)
 [TypeScript](https://en.wikipedia.org/wiki/TypeScript) is a [free and open source](https://en.wikipedia.org/wiki/Free_and_open_source) [programming language](https://en.wikipedia.org/wiki/Programming_language) developed and maintained by [Microsoft](https://en.wikipedia.org/wiki/Microsoft). It is a strict syntactical [superset](https://en.wikipedia.org/wiki/Superset) of [JavaScript](https://en.wikipedia.org/wiki/JavaScript) and adds optional [static typing](https://en.wikipedia.org/wiki/Static_typing) to the language. It is designed for the development of large applications and [transpiles](https://en.wikipedia.org/wiki/Source-to-source_compiler) to JavaScript. As it is a superset of JavaScript, existing JavaScript programs are also valid TypeScript programs.
 
+# 2013
+### SPARQL (1.1)
+[SPARQL 1.1](https://en.wikipedia.org/wiki/SPARQL) was recommended by the W3C in March, 2013.
+
 # 2014
 ### C++ (14)
 [C++14](https://en.wikipedia.org/wiki/C%2B%2B14) is a version of the [ISO](https://en.wikipedia.org/wiki/International_Organization_for_Standardization)/[IEC](https://en.wikipedia.org/wiki/International_Electrotechnical_Commission) 14882 standard for the [C++](https://en.wikipedia.org/wiki/C%2B%2B) programming language. C++14 was published as ISO/IEC 14882:2014 in December 2014.
