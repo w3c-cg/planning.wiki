@@ -83,7 +83,7 @@ RDF was adopted as a W3C recommendation in 1999. The RDF 1.0 specification was p
 ### I-X/I-Plan
 A portable cross-platform Java-based planning and collaboration support environment. Aid to multi-agent cooperative work and external services use. Plan representation based on the <I-N-C-A> conceptual model. Written in Java.
 
-### Web Services Description Language 1.0 (WSDL 1.0)
+### Web Services Description Language (WSDL 1.0)
 The [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language) (WSDL /ˈwɪz dəl/) is an [XML](https://en.wikipedia.org/wiki/XML)-based [interface description language](https://en.wikipedia.org/wiki/Interface_description_language) that is used for describing the functionality offered by a [web service](https://en.wikipedia.org/wiki/Web_service). The acronym is also used for any specific WSDL description of a web service (also referred to as a WSDL file), which provides a machine-readable description of how the service can be called, what parameters it expects, and what data structures it returns. Therefore, its purpose is roughly similar to that of a [type signature](https://en.wikipedia.org/wiki/Type_signature) in a programming language.
 
 # 2001
@@ -107,7 +107,7 @@ This extension of PDDL 2.1 from around 2002–2006 provides a more flexible mode
 This was the official language of the 3rd IPC in 2002. It introduced numeric [fluents](https://en.wikipedia.org/wiki/Fluent_(artificial_intelligence)) (e.g. to model non-binary resources such as fuel-level, time, energy, distance, weight, ...), plan-metrics (to allow quantitative evaluation of plans, and not just goal-driven, but utility-driven planning, i.e. optimization, metric-minimization/maximization), and durative/continuous actions (which could have variable, non-discrete length, conditions and effects). Eventually PDDL2.1 allowed the representation and solution of many more real-world problems than the original version of the language.
 
 # 2003
-### Business Process Execution Language 1.0 (BPEL 1.0)
+### Business Process Execution Language (BPEL 1.0)
 The [Web Services Business Process Execution Language](https://en.wikipedia.org/wiki/Business_Process_Execution_Language) (WS-BPEL), commonly known as BPEL (Business Process Execution Language), is an [OASIS](https://en.wikipedia.org/wiki/OASIS_(organization)) standard executable language for specifying actions within [business processes](https://en.wikipedia.org/wiki/Business_process) with [web services](https://en.wikipedia.org/wiki/Web_service). Processes in BPEL export and import information by using web service interfaces exclusively.
 
 ### Multi-agent Planning Language (MAPL)
@@ -117,7 +117,7 @@ Multi-agent Planning Language (MAPL, pronounced "maple") is an extension of PDDL
 Ontology with Polymorphic Types (OPT) was a profound extension of PDDL2.1 by [Drew McDermott](https://en.wikipedia.org/wiki/Drew_McDermott) from around 2003–2005 (with some similarities to PDDL+). It was an attempt to create a general-purpose notation for creating ontologies, defined as formalized conceptual frameworks for planning domains about which planning applications are to reason. Its syntax was based on PDDL, but it had a much more elaborate type system, which allowed users to make use of higher-order constructs such as explicit [λ-expressions](https://en.wikipedia.org/wiki/Lambda_calculus) allowing for efficient [type inference](https://en.wikipedia.org/wiki/Type_inference) (i.e. not only domain objects had types (level 0 types), but also the functions/fluents defined above these objects had types in the form of arbitrary mappings (level 1 types), which could be generic, so their parameters (the domain and range of the generic mapping) could be defined with variables, which could have an even higher level type (level 2 type) not to speak of that the mappings could be arbitrary, i.e. the domain or range of a function (e.g. predicate, numeric fluent) could be any level 0/1/2 type. For example, functions could map from arbitrary functions to arbitrary functions...). OPT was basically intended to be (almost) upwardly compatible with PDDL 2.1. The notation for processes and durative actions was borrowed mainly from PDDL+ and PDDL 2.1, but beyond that OPT offered many other significant extensions (e.g. data-structures, non-Boolean fluents, return-values for actions, links between actions, hierarchical action expansion, hierarchy of domain definitions, the use of [namespaces](https://en.wikipedia.org/wiki/XML_namespace) for compatibility with the [semantic web](https://en.wikipedia.org/wiki/Semantic_Web)).
 
 # 2004
-### Business Process Model and Notation 1.0 (BPMN 1.0)
+### Business Process Model and Notation (BPMN 1.0)
 [Business Process Model and Notation](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) (BPMN) is a [graphical representation](https://en.wikipedia.org/wiki/Information_visualization) for specifying [business processes](https://en.wikipedia.org/wiki/Business_process) in a [business process model](https://en.wikipedia.org/wiki/Business_process_modeling).
 
 ### Planning Domain Definition Language 2.2 (PDDL 2.2)
