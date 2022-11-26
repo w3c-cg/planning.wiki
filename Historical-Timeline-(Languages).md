@@ -52,10 +52,18 @@ JavaScript is a [high-level](https://en.wikipedia.org/wiki/High-level_programmin
 [JavaScript engines](https://en.wikipedia.org/wiki/JavaScript_engines) were originally used only in web browsers, but are now core components of some [servers](https://en.wikipedia.org/wiki/Server_(computing)) and a variety of [applications](https://en.wikipedia.org/wiki/Application_software). The most popular runtime system for this usage is [Node.js](https://en.wikipedia.org/wiki/Node.js).
 
 # 1997
+### ECMAScript (1st Edition)
+ECMAScript (/ˈɛkməskrɪpt/; ES) is a [JavaScript](https://en.wikipedia.org/wiki/JavaScript) standard intended to ensure the [interoperability](https://en.wikipedia.org/wiki/Interoperability) of [web pages](https://en.wikipedia.org/wiki/Web_page) across different [browsers](https://en.wikipedia.org/wiki/Web_browser). It is standardized by [Ecma International](https://en.wikipedia.org/wiki/Ecma_International) in the document [ECMA-262](https://www.ecma-international.org/publications/standards/Ecma-262.htm).
+
+ECMAScript is commonly used for [client-side scripting](https://en.wikipedia.org/wiki/Client-side_scripting) on the [World Wide Web](https://en.wikipedia.org/wiki/World_Wide_Web), and it is increasingly being used for writing server-side applications and services using [Node.js](https://en.wikipedia.org/wiki/Node.js) and other runtime environments.
+
 ### Ontology Inference Layer (OIL)
 [Ontology Inference Layer](https://en.wikipedia.org/wiki/Ontology_Inference_Layer) originated in Europe starting in 1997. OIL was developed by [Dieter Fensel](https://en.wikipedia.org/wiki/Dieter_Fensel), [Frank van Harmelen](https://en.wikipedia.org/wiki/Frank_van_Harmelen) ([Vrije Universiteit](https://en.wikipedia.org/wiki/Vrije_Universiteit), [Amsterdam](https://en.wikipedia.org/wiki/Amsterdam)) and [Ian Horrocks](https://en.wikipedia.org/wiki/Ian_Horrocks) ([University of Manchester](https://en.wikipedia.org/wiki/University_of_Manchester)) as part of the [IST](https://en.wikipedia.org/wiki/Information_Society_Technologies) OntoKnowledge project.
 
 # 1998
+### ECMAScript (2nd Edition)
+Editorial changes keep the specification fully aligned with ISO/IEC 16262 international standard.
+
 ### Extensible Markup Language (XML)
 [Extensible Markup Language](https://en.wikipedia.org/wiki/XML) (XML) is a [markup language](https://en.wikipedia.org/wiki/Markup_language) and [file format](https://en.wikipedia.org/wiki/File_format) for storing, transmitting, and reconstructing arbitrary data. It defines a set of rules for encoding [documents](https://en.wikipedia.org/wiki/Electronic_document) in a format that is both [human-readable](https://en.wikipedia.org/wiki/Human-readable_medium) and [machine-readable](https://en.wikipedia.org/wiki/Machine-readable_data). The [World Wide Web Consortium](https://en.wikipedia.org/wiki/World_Wide_Web_Consortium)'s XML 1.0 Specification of 1998 and several other related specifications —all of them free [open standards](https://en.wikipedia.org/wiki/Open_standard) — define XML.
 
@@ -63,6 +71,9 @@ JavaScript is a [high-level](https://en.wikipedia.org/wiki/High-level_programmin
 The [Planning Domain Definition Language](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language) (PDDL) is an attempt to standardize [Artificial Intelligence (AI) planning](https://en.wikipedia.org/wiki/Automated_planning_and_scheduling) languages. It was first developed by [Drew McDermott](https://en.wikipedia.org/wiki/Drew_McDermott) and his colleagues in 1998 (inspired by [STRIPS](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver) and [ADL](https://en.wikipedia.org/wiki/Action_description_language) among others) mainly to make the 1998/2000 [International Planning Competition (IPC)](http://ipc.icaps-conference.org/) possible, and then evolved with each competition. The standardization provided by PDDL has the benefit of making research more reusable and easily comparable, though at the cost of some expressive power, compared to domain-specific systems.
 
 # 1999
+### ECMAScript (3rd Edition)
+Added regular expressions, better string handling, new control statements, try/catch exception handling, tighter definition of errors, formatting for numeric output, and other enhancements.
+
 ### DARPA Agent Markup Language (DAML)
 The [DARPA Agent Markup Language](https://en.wikipedia.org/wiki/DARPA_Agent_Markup_Language) (DAML) was the name of a US funding program at the US [Defense Advanced Research Projects Agency](https://en.wikipedia.org/wiki/Defense_Advanced_Research_Projects_Agency) (DARPA) started in 1999 by then Program Manager [James Hendler](https://en.wikipedia.org/wiki/James_Hendler), and later run by Murray Burke, Mark Greaves, and Michael Pagels. The program focused on the creation of machine-readable representations for the Web.
 
@@ -167,12 +178,18 @@ WSDL 2.0 became a W3C recommendation in June 2007. The changes are the following
 This was the official language of the deterministic track of the [6th](http://icaps-conference.org/ipc2008/) and [7th](http://www.plg.inf.uc3m.es/ipc2011-deterministic) IPC in 2008 and 2011 respectively. It introduced object-fluents (i.e. functions' range now could be not only numerical (integer or real), but it could be any object-type also). Thus PDDL 3.1 adapted the language even more to modern expectations with a syntactically seemingly small, but semantically quite significant change in expressiveness.
 
 # 2009
+### ECMAScript (5th Edition)
+Adds "strict mode", a subset intended to provide more thorough error checking and avoid error-prone constructs. Clarifies many ambiguities in the 3rd edition specification, and accommodates behavior of real-world implementations that differed consistently from that specification. Adds some new features, such as getters and setters, library support for [JSON](https://en.wikipedia.org/wiki/JSON), and more complete [reflection](https://en.wikipedia.org/wiki/Reflection_(computer_science)) on object properties.
+
 ### Web Ontology Language 2.0 (OWL 2)
 [OWL 2](https://en.wikipedia.org/wiki/Web_Ontology_Language) became a W3C recommendation in October 2009.
 
 # 2011
 ### Business Process Model and Notation 2.0 (BPMN 2.0)
 [Business Process Model and Notation](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) (BPMN) is a [graphical representation](https://en.wikipedia.org/wiki/Information_visualization) for specifying [business processes](https://en.wikipedia.org/wiki/Business_process) in a [business process model](https://en.wikipedia.org/wiki/Business_process_modeling).
+
+### ECMAScript (5.1 Edition)
+This edition 5.1 of the ECMAScript standard is fully aligned with the third edition of the international standard ISO/IEC 16262:2011.
 
 ### Relational Dynamic influence Diagram Language (RDDL)
 Relational Dynamic influence Diagram Language (RDDL) was the official language of the uncertainty track of the [7th](http://users.cecs.anu.edu.au/~ssanner/IPPC_2011/) IPC in 2011. Conceptually it is based on PPDDL 1.0 and PDDL 3.0, but practically it is a completely different language both syntactically and semantically. The introduction of partial observability is one of the most important changes in RDDL compared to PPDDL 1.0. It allows efficient description of [Markov Decision Processes (MDPs)](https://en.wikipedia.org/wiki/Markov_decision_process) and [Partially Observable Markov Decision Processes (POMDPs)](https://en.wikipedia.org/wiki/Partially_observable_Markov_decision_process) by representing everything (state-fluents, observations, actions, ...) with variables. This way RDDL departs from PDDL significantly. Grounded RDDL corresponds to [Dynamic Bayesian Networks (DBNs)](https://en.wikipedia.org/wiki/Dynamic_Bayesian_network) similarly to PPDDL1.0, but RDDL is more expressive than PPDDL 1.0.
@@ -183,3 +200,7 @@ Multi-agent PDDL (MA-PDDL) is a minimalistic, modular extension of [PDDL 3.1](ht
 
 ### TypeScript
 [TypeScript](https://en.wikipedia.org/wiki/TypeScript) is a [free and open source](https://en.wikipedia.org/wiki/Free_and_open_source) [programming language](https://en.wikipedia.org/wiki/Programming_language) developed and maintained by [Microsoft](https://en.wikipedia.org/wiki/Microsoft). It is a strict syntactical [superset](https://en.wikipedia.org/wiki/Superset) of [JavaScript](https://en.wikipedia.org/wiki/JavaScript) and adds optional [static typing](https://en.wikipedia.org/wiki/Static_typing) to the language. It is designed for the development of large applications and [transpiles](https://en.wikipedia.org/wiki/Source-to-source_compiler) to JavaScript. As it is a superset of JavaScript, existing JavaScript programs are also valid TypeScript programs.
+
+# 2015
+### ECMAScript (ECMAScript 2015)
+The 6th edition, ECMAScript 6 (ES6) and later renamed to ECMAScript 2015, was finalized in June 2015. This update adds significant new syntax for writing complex applications, including class declarations (`class Foo { ... }`), ES6 modules like `import * as moduleName from "..."; export const Foo`, but defines them semantically in the same terms as ECMAScript 5 strict mode. Other new features include iterators and `for...of` loops, [Python](https://en.wikipedia.org/wiki/Python_(programming_language))-style generators, arrow function expression (`() => {...}`), `let` keyword for local declarations, `const` keyword for constant local declarations, binary data, typed arrays, new collections (maps, sets and `WeakMap`), [promises](https://en.wikipedia.org/wiki/Futures_and_promises), number and math enhancements, reflection, proxies (metaprogramming for virtual objects and wrappers) and [template literals](https://en.wikipedia.org/wiki/String_interpolation#JavaScript) using backticks (`` ` ``) for multi-line strings without [escape characters](https://en.wikipedia.org/wiki/Escape_character). The complete list is extensive. As the first "ECMAScript Harmony" specification, it is also known as "ES6 Harmony".
