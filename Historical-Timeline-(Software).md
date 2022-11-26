@@ -7,22 +7,22 @@
 [The Stanford Research Institute Problem Solver](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver), known by its acronym STRIPS, is an [automated planner](https://en.wikipedia.org/wiki/Automated_planning) developed by [Richard Fikes](https://en.wikipedia.org/wiki/Richard_Fikes) and [Nils Nilsson](https://en.wikipedia.org/wiki/Nils_Nilsson_(researcher)) in 1971 at [SRI International](https://en.wikipedia.org/wiki/SRI_International).
 
 ### Traverser
-Traverser (also called Graph Traverser 4 - GT4) was created by Austin Tate during 1971-1972 in an undergraduate student project in Computer Studies at the University of Lancaster. It built on the work of Donald Michie and his colleagues at the Department of Machine Intelligence and Perception at the University of Edinburgh. Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
+Traverser (also called Graph Traverser 4 - GT4) was created by [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate) during 1971-1972 in an undergraduate student project in Computer Studies at the University of Lancaster. It built on the work of Donald Michie and his colleagues at the Department of Machine Intelligence and Perception at the University of Edinburgh. Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
 
 # 1972
 ### Interplan
-An early planning system whose search was directed by finding and debugging "approaches" that handled the goal structure underlying the problem. Interplan was created in 1972-1975 as part of Austin Tate's PhD, supervised by Professor Donald Michie at the Machine Intelligence Research Unit at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
+An early planning system whose search was directed by finding and debugging "approaches" that handled the goal structure underlying the problem. Interplan was created in 1972-1975 as part of [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate)'s PhD, supervised by Professor Donald Michie at the Machine Intelligence Research Unit at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
 
 # 1975
 ### Nonlin
-The original hierarchical task network, partial-order planner - used as the basis for text book descriptions of this type of technology (Russell & Norvig). Nonlin was created in 1975-1976 during the first year of the UK Science Research Council project entitled "Planning: a joint AI/OR Approach" whose Principal Investigator was Professor Bernard Meltzer. Austin Tate was the AI researcher on the project and Lesley Daniel was the Operational Research researcher. Nonlin continued to be developed in the 1982-3 period in joint work with Steve Vere at the NASA Jet Propulsion Laboratory (who created the DEVISER planner), and with Andrew Whiter at Systems Designers Ltd in the UK. Brian Drabble's Excalibur planner was built on Nonlin by adding a qualitative process reasoner. Writen in [POP-2](https://en.wikipedia.org/wiki/POP-2).
+The original hierarchical task network, partial-order planner - used as the basis for text book descriptions of this type of technology (Russell & Norvig). Nonlin was created in 1975-1976 during the first year of the UK Science Research Council project entitled "Planning: a joint AI/OR Approach" whose Principal Investigator was Professor Bernard Meltzer. [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate) was the AI researcher on the project and Lesley Daniel was the Operational Research researcher. Nonlin continued to be developed in the 1982-3 period in joint work with Steve Vere at the NASA Jet Propulsion Laboratory (who created the DEVISER planner), and with Andrew Whiter at Systems Designers Ltd in the UK. Brian Drabble's Excalibur planner was built on Nonlin by adding a qualitative process reasoner. Writen in [POP-2](https://en.wikipedia.org/wiki/POP-2).
 
 # 1983
 ### Deviser
 "The 'Deviser III' automated spacecraft mission planner prototype can plan complete Voyager spacecraft operational sequences consisting of over 100 data capture goals, working 10-50 times faster than a human analyst. The planner generates a loop-free network of actions and events resembling a program evaluation and review technique chart. Actions, events, and inferences are the building blocks from which plans are assembled. It is noted that, for a very large spacecraft mission plan, the backtracking through remembered decision trees entailed by this artificial intelligence system can consume megabyte quantities of computer memory."
 
 ### O-Plan
-An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". Plan representation based on the &lt;I-N-OVA&gt; model. Runnable as a Web Service. Written in [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp) with User Interface and Web Service elements in Java.
+An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". Plan representation based on the &lt;I-N-OVA&gt; model. Runnable as a Web Service. Written in [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp) with User Interface and Web Service elements in [Java](https://en.wikipedia.org/wiki/Java_(programming_language)).
 
 # 1988
 ### Excalibur
@@ -34,4 +34,4 @@ Brian Drabble's Ph.D project Excalibur planner linked [HTN planning methods](htt
 
 # 2000
 ### I-X/I-Plan
-A portable cross-platform Java-based planning and collaboration support environment. Aid to multi-agent cooperative work and external services use. Plan representation based on the <I-N-C-A> conceptual model. Written in Java.
+A portable cross-platform Java-based planning and collaboration support environment. Aid to multi-agent cooperative work and external services use. Plan representation based on the <I-N-C-A> conceptual model. Written in [Java](https://en.wikipedia.org/wiki/Java_(programming_language)).
