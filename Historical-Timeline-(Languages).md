@@ -58,7 +58,7 @@ The [event calculus](https://en.wikipedia.org/wiki/Event_calculus) is a [logical
 In [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence), [action description language](https://en.wikipedia.org/wiki/Action_description_language) (ADL) is an [automated planning and scheduling](https://en.wikipedia.org/wiki/Automated_planning_and_scheduling) system in particular for robots. It is considered an advancement of [STRIPS](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver). Edwin Pednault proposed this language in 1987. It is an example of an [action language](https://en.wikipedia.org/wiki/Action_language).
 
 # 1989
-### C++
+### C++ (2.0)
 In 1989, C++ 2.0 was released. New features in 2.0 included multiple inheritance, abstract classes, static member functions, [const member functions](https://en.wikipedia.org/wiki/Const_correctness), and protected members.
 
 # 1990
