@@ -228,7 +228,7 @@ The 10th edition, or ECMAScript 2019, was published in June 2019. Added features
 Another notable change is that so-called catch binding became optional.
 
 # 2020
-### ECMAScript (1th Edition)
+### ECMAScript (11th Edition)
 The 11th edition, or ECMAScript 2020, was published in June 2020. In addition to new functions, this version introduces a `BigInt` primitive type for arbitrary-sized integers, the [nullish coalescing operator](https://en.wikipedia.org/wiki/Null_coalescing_operator), and the [globalThis object](https://en.wikipedia.org/wiki/JavaScript_syntax#Declaration_and_assignment).
 
 `BigInt`s are created either with the `BigInt` constructor or with the syntax `10n`, where "n" is placed after the number literal. `BigInt`s allow the representation and manipulation of integers beyond `Number.MAX_SAFE_INTEGER`, while `Number`s are represented by a double-precision 64-bit [IEEE 754](https://en.wikipedia.org/wiki/IEEE_754) value. The built-in functions in `Math` are not compatible with `BigInt`s; for example, exponentiation of `BigInt`s must be done with the `**` operator instead of `Math.pow`.
