@@ -202,25 +202,25 @@ Multi-agent PDDL (MA-PDDL) is a minimalistic, modular extension of [PDDL 3.1](ht
 [TypeScript](https://en.wikipedia.org/wiki/TypeScript) is a [free and open source](https://en.wikipedia.org/wiki/Free_and_open_source) [programming language](https://en.wikipedia.org/wiki/Programming_language) developed and maintained by [Microsoft](https://en.wikipedia.org/wiki/Microsoft). It is a strict syntactical [superset](https://en.wikipedia.org/wiki/Superset) of [JavaScript](https://en.wikipedia.org/wiki/JavaScript) and adds optional [static typing](https://en.wikipedia.org/wiki/Static_typing) to the language. It is designed for the development of large applications and [transpiles](https://en.wikipedia.org/wiki/Source-to-source_compiler) to JavaScript. As it is a superset of JavaScript, existing JavaScript programs are also valid TypeScript programs.
 
 # 2015
-### ECMAScript (ECMAScript 2015)
+### ECMAScript (2015)
 The 6th edition, ECMAScript 6 (ES6) and later renamed to ECMAScript 2015, was finalized in June 2015. This update adds significant new syntax for writing complex applications, including class declarations (`class Foo { ... }`), ES6 modules like `import * as moduleName from "..."; export const Foo`, but defines them semantically in the same terms as ECMAScript 5 strict mode. Other new features include iterators and `for...of` loops, [Python](https://en.wikipedia.org/wiki/Python_(programming_language))-style generators, arrow function expression (`() => {...}`), `let` keyword for local declarations, `const` keyword for constant local declarations, binary data, typed arrays, new collections (maps, sets and `WeakMap`), [promises](https://en.wikipedia.org/wiki/Futures_and_promises), number and math enhancements, reflection, proxies (metaprogramming for virtual objects and wrappers) and [template literals](https://en.wikipedia.org/wiki/String_interpolation#JavaScript) using backticks (`` ` ``) for multi-line strings without [escape characters](https://en.wikipedia.org/wiki/Escape_character). The complete list is extensive. As the first "ECMAScript Harmony" specification, it is also known as "ES6 Harmony".
 
 # 2016
-### ECMAScript (ECMAScript 2016)
+### ECMAScript (2016)
 The 7th edition, or ECMAScript 2016, was finalized in June 2016. Its features include block-scoping of variables and functions, destructuring patterns (of variables), [proper tail calls](https://en.wikipedia.org/wiki/Tail_call), exponentiation operator `**` for numbers, `await`, `async` keywords for asynchronous programming (as a preparation for ES2017), and the `Array.prototype.includes` function.
 
 The exponentiation operator is equivalent to `Math.pow`, but provides a simpler syntax similar to languages like Python, F#, Perl, and Ruby. `async` / `await` was hailed as an easier way to use promises and develop asynchronous code.
 
 # 2017
-### ECMAScript (ECMAScript 2017)
+### ECMAScript (2017)
 The 8th edition, or ECMAScript 2017, was finalized in June 2017. Its features include the `Object.values`, `Object.entries` and `Object.getOwnPropertyDescriptors` functions for easy manipulation of Objects, `async` / `await` constructions which use generators and promises, and additional features for concurrency and [atomics](https://en.wikipedia.org/wiki/Linearizability).
 
 # 2018
-### ECMAScript (ECMAScript 2018)
+### ECMAScript (2018)
 The 9th edition, or ECMAScript 2018, was finalized in June 2018. New features include the spread operator and rest parameters (`...`) for object literals, asynchronous iteration, `Promise.prototype.finally` and additions to RegExp.
 
 # 2019
-### ECMAScript (ECMAScript 2019)
+### ECMAScript (2019)
 The 10th edition, or ECMAScript 2019, was published in June 2019. Added features include, but are not limited to, `Array.prototype.flat`, `Array.prototype.flatMap`, changes to `Array.sort` and `Object.fromEntries`.
 
 `Array.sort` is now guaranteed to be stable, meaning that elements with the same sorting precedence will appear in the same order in the sorted array. `Array.prototype.flat(depth=1)` flattens an array to a specified depth, meaning that all subarray elements (up to the specified depth) are concatenated recursively.
@@ -228,7 +228,7 @@ The 10th edition, or ECMAScript 2019, was published in June 2019. Added features
 Another notable change is that so-called catch binding became optional.
 
 # 2020
-### ECMAScript (ECMAScript 2020)
+### ECMAScript (2020)
 The 11th edition, or ECMAScript 2020, was published in June 2020. In addition to new functions, this version introduces a `BigInt` primitive type for arbitrary-sized integers, the [nullish coalescing operator](https://en.wikipedia.org/wiki/Null_coalescing_operator), and the [globalThis object](https://en.wikipedia.org/wiki/JavaScript_syntax#Declaration_and_assignment).
 
 `BigInt`s are created either with the `BigInt` constructor or with the syntax `10n`, where "n" is placed after the number literal. `BigInt`s allow the representation and manipulation of integers beyond `Number.MAX_SAFE_INTEGER`, while `Number`s are represented by a double-precision 64-bit [IEEE 754](https://en.wikipedia.org/wiki/IEEE_754) value. The built-in functions in `Math` are not compatible with `BigInt`s; for example, exponentiation of `BigInt`s must be done with the `**` operator instead of `Math.pow`.
@@ -236,9 +236,9 @@ The 11th edition, or ECMAScript 2020, was published in June 2020. In addition to
 The nullish coalescing operator, `??`, returns its right-hand side operand when its left-hand side is `null` or `undefined`. This contrasts with the `||` operator, which would return `"string"` for all "falsy" values.
 
 # 2021
-### ECMAScript (ECMAScript 2021)
+### ECMAScript (2021)
 The 12th edition, ECMAScript 2021, was published in June 2021. This version introduces the `replaceAll` method for strings; `Promise.any`, a promise combinator that short-circuits when an input value is fulfilled; `AggregateError`, a new error type to represent multiple errors at once; logical assignment operators (`??=`, `&&=`, `||=`); `WeakRef`, for referring to a target object without preserving it from garbage collection, and `FinalizationRegistry`, to manage registration and unregistration of cleanup operations performed when target objects are garbage collected; separators for numeric literals (`1_000`); and `Array.prototype.sort` was made more precise, reducing the amount of cases that result in an implementation-defined sort order.
 
 # 2022
-### ECMAScript (ECMAScript 2022)
+### ECMAScript (2022)
 The 13th edition, ECMAScript 2022, was published in June 2022. This version introduces top-level `await`, allowing the keyword to be used at the top level of modules; new class elements: public and private instance fields, public and private static fields, private instance methods and accessors, and private static methods and accessors; static blocks inside classes, to perform per-class evaluation initialization; the `#x in obj` syntax, to test for presence of private fields on objects; [regular expression](https://en.wikipedia.org/wiki/Regular_expression) match indices via the `/d` flag, which provides start and end indices for matched substrings; the cause property on `Error` objects, which can be used to record a causation chain in errors; the at method for `String`s, `Array`s, and `TypedArray`s, which allows relative indexing; and `Object.hasOwn`, a convenient alternative to `Object.prototype.hasOwnProperty`.
