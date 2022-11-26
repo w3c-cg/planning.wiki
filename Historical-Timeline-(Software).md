@@ -4,7 +4,7 @@
 
 # 1971
 ### Traverser
-Traverser (also called Graph Traverser 4 - GT4) was created during 1971-1972 in an undergraduate student project in Computer Studies at the University of Lancaster. It built on the work of Donald Michie and his colleagues at the Department of Machine Intelligence and Perception at the University of Edinburgh. Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
+Traverser (also called Graph Traverser 4 - GT4) was created by Austin Tate during 1971-1972 in an undergraduate student project in Computer Studies at the University of Lancaster. It built on the work of Donald Michie and his colleagues at the Department of Machine Intelligence and Perception at the University of Edinburgh. Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
 
 # 1972
 ### Interplan
