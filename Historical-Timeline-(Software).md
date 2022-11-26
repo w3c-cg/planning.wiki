@@ -22,7 +22,7 @@ The original hierarchical task network, partial-order planner - used as the basi
 "The 'Deviser III' automated spacecraft mission planner prototype can plan complete Voyager spacecraft operational sequences consisting of over 100 data capture goals, working 10-50 times faster than a human analyst. The planner generates a loop-free network of actions and events resembling a program evaluation and review technique chart. Actions, events, and inferences are the building blocks from which plans are assembled. It is noted that, for a very large spacecraft mission plan, the backtracking through remembered decision trees entailed by this artificial intelligence system can consume megabyte quantities of computer memory."
 
 ### O-Plan
-An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". Plan representation based on the <I-N-OVA> model. Runnable as a Web Service. Written in [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp) with User Interface and Web Service elements in Java.
+An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". Plan representation based on the &lt;I-N-OVA&gt; model. Runnable as a Web Service. Written in [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp) with User Interface and Web Service elements in Java.
 
 # 1988
 ### Excalibur
