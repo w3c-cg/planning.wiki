@@ -45,7 +45,7 @@
 
 # S
 ### [Satplan](https://en.wikipedia.org/wiki/Satplan)
-### [Service Choreography](https://en.wikipedia.org/wiki/Service_choreography)
+### [Service choreography](https://en.wikipedia.org/wiki/Service_choreography)
 ### [Service-oriented architecture](https://en.wikipedia.org/wiki/Service-oriented_architecture)
 ### [Service-oriented modeling](https://en.wikipedia.org/wiki/Service-oriented_modeling)
 ### [Solver](https://en.wikipedia.org/wiki/Solver)
