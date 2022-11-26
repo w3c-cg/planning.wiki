@@ -8,10 +8,6 @@
 
 Lisp was originally created as a practical [mathematical notation](https://en.wikipedia.org/wiki/Mathematical_notation) for [computer programs](https://en.wikipedia.org/wiki/Computer_program), influenced by (though not originally derived from) the notation of [Alonzo Church](https://en.wikipedia.org/wiki/Alonzo_Church)'s [lambda calculus](https://en.wikipedia.org/wiki/Lambda_calculus). It quickly became a favored programming language for [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) (AI) research. As one of the earliest programming languages, Lisp pioneered many ideas in [computer science](https://en.wikipedia.org/wiki/Computer_science), including [tree data structures](https://en.wikipedia.org/wiki/Tree_(data_structure)), [automatic storage management](https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)), [dynamic typing](https://en.wikipedia.org/wiki/Dynamic_typing), [conditionals](https://en.wikipedia.org/wiki/Conditional_(computer_programming)), [higher-order functions](https://en.wikipedia.org/wiki/Higher-order_function), [recursion](https://en.wikipedia.org/wiki/Recursion_(computer_science)), the [self-hosting compiler](https://en.wikipedia.org/wiki/Self-hosting_(compilers)), and the [read–eval–print loop](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop).
 
-# 1959
-### General Problem Solver
-[General Problem Solver](https://en.wikipedia.org/wiki/General_Problem_Solver) (GPS) is a [computer program](https://en.wikipedia.org/wiki/Computer_program) created in 1959 by [Herbert A. Simon](https://en.wikipedia.org/wiki/Herbert_A._Simon), [J. C. Shaw](https://en.wikipedia.org/wiki/Cliff_Shaw), and [Allen Newell](https://en.wikipedia.org/wiki/Allen_Newell) ([RAND Corporation](https://en.wikipedia.org/wiki/RAND_Corporation)) intended to work as a universal problem [solver](https://en.wikipedia.org/wiki/Solver_(computer_science)) machine.
-
 # 1963
 ### Situation Calculus
 The [situation calculus](https://en.wikipedia.org/wiki/Situation_calculus) is a [logic](https://en.wikipedia.org/wiki/Logic) formalism designed for representing and reasoning about dynamical domains. It was first introduced by [John McCarthy](https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)) in 1963.
@@ -24,28 +20,15 @@ The [situation calculus](https://en.wikipedia.org/wiki/Situation_calculus) is a 
 ### Stanford Research Institute Problem Solver (STRIPS)
 [The Stanford Research Institute Problem Solver](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver), known by its acronym STRIPS, is an [automated planner](https://en.wikipedia.org/wiki/Automated_planning) developed by [Richard Fikes](https://en.wikipedia.org/wiki/Richard_Fikes) and [Nils Nilsson](https://en.wikipedia.org/wiki/Nils_Nilsson_(researcher)) in 1971 at [SRI International](https://en.wikipedia.org/wiki/SRI_International).
 
-### Traverser
-Traverser (also called Graph Traverser 4 - GT4) was created during 1971-1972 in an undergraduate student project in Computer Studies at the University of Lancaster. It built on the work of Donald Michie and his colleagues at the Department of Machine Intelligence and Perception at the University of Edinburgh. Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
-
 # 1972
-### Interplan
-An early planning system whose search was directed by finding and debugging "approaches" that handled the goal structure underlying the problem. Interplan was created in 1972-1975 as part of Austin Tate's PhD, supervised by Professor Donald Michie at the Machine Intelligence Research Unit at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
-
 ### Prolog
 [Prolog](https://en.wikipedia.org/wiki/Prolog) is a [logic programming](https://en.wikipedia.org/wiki/Logic_programming) language associated with [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) and [computational linguistics](https://en.wikipedia.org/wiki/Computational_linguistics). Prolog has its roots in [first-order logic](https://en.wikipedia.org/wiki/First-order_logic), a [formal logic](https://en.wikipedia.org/wiki/Formal_logic), and unlike many other [programming languages](https://en.wikipedia.org/wiki/Programming_language), Prolog is intended primarily as a [declarative programming](https://en.wikipedia.org/wiki/Declarative_programming) language: the program logic is expressed in terms of [relations](https://en.wikipedia.org/wiki/Finitary_relation), represented as facts and [rules](https://en.wikipedia.org/wiki/Rule_of_inference). A [computation](https://en.wikipedia.org/wiki/Computation) is initiated by running a query over these relations.
 
 The language was developed and implemented in Marseille, France, in 1972 by [Alain Colmerauer](https://en.wikipedia.org/wiki/Alain_Colmerauer) with Philippe Roussel, based on [Robert Kowalski](https://en.wikipedia.org/wiki/Robert_Kowalski)'s procedural interpretation of [Horn clauses](https://en.wikipedia.org/wiki/Horn_clause) at [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh).
 
-# 1975
-### Nonlin
-The original hierarchical task network, partial-order planner - used as the basis for text book descriptions of this type of technology (Russell & Norvig). Nonlin was created in 1975-1976 during the first year of the UK Science Research Council project entitled "Planning: a joint AI/OR Approach" whose Principal Investigator was Professor Bernard Meltzer. Austin Tate was the AI researcher on the project and Lesley Daniel was the Operational Research researcher. Nonlin continued to be developed in the 1982-3 period in joint work with Steve Vere at the NASA Jet Propulsion Laboratory (who created the DEVISER planner), and with Andrew Whiter at Systems Designers Ltd in the UK. Brian Drabble's Excalibur planner was built on Nonlin by adding a qualitative process reasoner. Writen in [POP-2](https://en.wikipedia.org/wiki/POP-2).
-
 # 1983
 ### Interval Calculus
 [Interval Calculus](https://en.wikipedia.org/wiki/Allen%27s_interval_algebra), the first widely used formalization of temporal events, is invented by [James F. Allen](https://en.wikipedia.org/wiki/James_F._Allen_(computer_scientist)).
-
-### O-Plan
-An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". Plan representation based on the <I-N-OVA> model. Runnable as a Web Service. Written in [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp) with User Interface and Web Service elements in Java.
 
 # 1986
 ### Event Calculus
@@ -56,9 +39,6 @@ The [event calculus](https://en.wikipedia.org/wiki/Event_calculus) is a [logical
 In [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence), [action description language](https://en.wikipedia.org/wiki/Action_description_language) (ADL) is an [automated planning and scheduling](https://en.wikipedia.org/wiki/Automated_planning_and_scheduling) system in particular for robots. It is considered an advancement of [STRIPS](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver). Edwin Pednault proposed this language in 1987. It is an example of an [action language](https://en.wikipedia.org/wiki/Action_language).
 
 # 1995
-### Graphplan
-[Graphplan](https://en.wikipedia.org/wiki/Graphplan) is an [algorithm](https://en.wikipedia.org/wiki/Algorithm) for [automated planning](https://en.wikipedia.org/wiki/Automated_planning) developed by [Avrim Blum](https://en.wikipedia.org/wiki/Avrim_Blum) and Merrick Furst in 1995. Graphplan takes as input a planning problem expressed in [STRIPS](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver) and produces, if one is possible, a sequence of operations for reaching a goal state.
-
 ### Java
 [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) is a [high-level](https://en.wikipedia.org/wiki/High-level_programming_language), [class-based](https://en.wikipedia.org/wiki/Class-based_programming), [object-oriented](https://en.wikipedia.org/wiki/Object-oriented_programming) [programming language](https://en.wikipedia.org/wiki/Programming_language) that is designed to have as few implementation [dependencies](https://en.wikipedia.org/wiki/Dependency_(computer_science)) as possible. It is a [general-purpose](https://en.wikipedia.org/wiki/General-purpose_language) programming language intended to let [programmers](https://en.wikipedia.org/wiki/Programmer) write once, run anywhere ([WORA](https://en.wikipedia.org/wiki/Write_once,_run_anywhere)), meaning that [compiled](https://en.wikipedia.org/wiki/Compiler) Java code can run on all platforms that support Java without the need to recompile. Java applications are typically compiled to [bytecode](https://en.wikipedia.org/wiki/Java_bytecode) that can run on any [Java virtual machine](https://en.wikipedia.org/wiki/Java_virtual_machine) (JVM) regardless of the underlying [computer architecture](https://en.wikipedia.org/wiki/Computer_architecture). The [syntax](https://en.wikipedia.org/wiki/Syntax_(programming_languages)) of Java is similar to [C](https://en.wikipedia.org/wiki/C_(programming_language)) and [C++](https://en.wikipedia.org/wiki/C%2B%2B), but has fewer [low-level](https://en.wikipedia.org/wiki/Low-level_programming_language) facilities than either of them. The Java runtime provides dynamic capabilities (such as [reflection](https://en.wikipedia.org/wiki/Reflective_programming) and runtime code modification) that are typically not available in traditional compiled languages. As of 2019, Java was one of the most [popular programming languages in use](https://en.wikipedia.org/wiki/Measuring_programming_language_popularity) according to [GitHub](https://en.wikipedia.org/wiki/GitHub), particularly for [client–server](https://en.wikipedia.org/wiki/Client%E2%80%93server_model) [web applications](https://en.wikipedia.org/wiki/Web_application), with a reported 9 million developers.
 
@@ -96,9 +76,6 @@ RDF is a directed graph composed of triple statements. An RDF graph statement is
 RDF was adopted as a W3C recommendation in 1999. The RDF 1.0 specification was published in 2004, the RDF 1.1 specification in 2014. [SPARQL](https://en.wikipedia.org/wiki/SPARQL) is a standard query language for RDF graphs. [RDFS](https://en.wikipedia.org/wiki/RDFS), [OWL](https://en.wikipedia.org/wiki/Web_Ontology_Language) and [SHACL](https://en.wikipedia.org/wiki/SHACL) are [ontology languages](https://en.wikipedia.org/wiki/Ontology_language) that are used to describe RDF data.
 
 # 2000
-### I-X/I-Plan
-A portable cross-platform Java-based planning and collaboration support environment. Aid to multi-agent cooperative work and external services use. Plan representation based on the <I-N-C-A> conceptual model. Written in Java.
-
 ### Web Services Description Language (WSDL 1.0)
 The [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language) (WSDL /ˈwɪz dəl/) is an [XML](https://en.wikipedia.org/wiki/XML)-based [interface description language](https://en.wikipedia.org/wiki/Interface_description_language) that is used for describing the functionality offered by a [web service](https://en.wikipedia.org/wiki/Web_service). The acronym is also used for any specific WSDL description of a web service (also referred to as a WSDL file), which provides a machine-readable description of how the service can be called, what parameters it expects, and what data structures it returns. Therefore, its purpose is roughly similar to that of a [type signature](https://en.wikipedia.org/wiki/Type_signature) in a programming language.
 
