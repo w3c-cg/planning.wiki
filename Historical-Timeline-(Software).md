@@ -13,9 +13,14 @@ An early planning system whose search was directed by finding and debugging "app
 # 1975
 ### Nonlin
 The original hierarchical task network, partial-order planner - used as the basis for text book descriptions of this type of technology (Russell & Norvig). Nonlin was created in 1975-1976 during the first year of the UK Science Research Council project entitled "Planning: a joint AI/OR Approach" whose Principal Investigator was Professor Bernard Meltzer. Austin Tate was the AI researcher on the project and Lesley Daniel was the Operational Research researcher. Nonlin continued to be developed in the 1982-3 period in joint work with Steve Vere at the NASA Jet Propulsion Laboratory (who created the DEVISER planner), and with Andrew Whiter at Systems Designers Ltd in the UK. Brian Drabble's Excalibur planner was built on Nonlin by adding a qualitative process reasoner. Writen in [POP-2](https://en.wikipedia.org/wiki/POP-2).
+
 # 1983
 ### O-Plan
 An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". Plan representation based on the <I-N-OVA> model. Runnable as a Web Service. Written in [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp) with User Interface and Web Service elements in Java.
+
+# 1988
+### Excalibur
+Brian Drabble's Ph.D project Excalibur planner linked HTN planning methods with qualitative process reasoning. It was based partly on the [Nonlin](http://www.aiai.ed.ac.uk/project/nonlin/) hierarchical partial-order AI planning system, developed by [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) at the University of Edinburgh.
 
 # 1995
 ### Graphplan
