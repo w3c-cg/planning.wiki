@@ -7,6 +7,7 @@
 ### [Business process modeling](https://en.wikipedia.org/wiki/Business_process_modeling)
 
 # C
+### [Component-based software engineering](https://en.wikipedia.org/wiki/Component-based_software_engineering)
 ### [Concurrency](https://en.wikipedia.org/wiki/Concurrency_(computer_science))
 ### [Control flow](https://en.wikipedia.org/wiki/Control_flow)
 ### [Control-flow diagram](https://en.wikipedia.org/wiki/Control-flow_diagram)
@@ -15,6 +16,7 @@
 # D
 ### [Dataflow](https://en.wikipedia.org/wiki/Dataflow)
 ### [Dataflow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram)
+### [Domain-driven design](https://en.wikipedia.org/wiki/Domain-driven_design)
 
 # F
 ### [Forward chaining](https://en.wikipedia.org/wiki/Forward_chaining)
@@ -32,6 +34,7 @@
 
 # O
 ### [Ontology](https://en.wikipedia.org/wiki/Ontology_(information_science))
+### [Orchestration](https://en.wikipedia.org/wiki/Orchestration_(computing))
 
 # P
 ### [Partial-order planning](https://en.wikipedia.org/wiki/Partial-order_planning)
@@ -42,6 +45,9 @@
 
 # S
 ### [Satplan](https://en.wikipedia.org/wiki/Satplan)
+### [Service Choreography](https://en.wikipedia.org/wiki/Service_choreography)
+### [Service-oriented architecture](https://en.wikipedia.org/wiki/Service-oriented_architecture)
+### [Service-oriented modeling](https://en.wikipedia.org/wiki/Service-oriented_modeling)
 ### [Solver](https://en.wikipedia.org/wiki/Solver)
 ### [State space](https://en.wikipedia.org/wiki/State_space)
 ### [State space planning](https://en.wikipedia.org/wiki/State_space_planning)
@@ -49,4 +55,5 @@
 ### [Synchronization](https://en.wikipedia.org/wiki/Synchronization_(computer_science))
 
 # W
+### [Web service](https://en.wikipedia.org/wiki/Web_service)
 ### [Workflow](https://en.wikipedia.org/wiki/Workflow)
