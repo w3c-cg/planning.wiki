@@ -160,6 +160,9 @@ The [Web Services Business Process Execution Language](https://en.wikipedia.org/
 WSDL 2.0 became a W3C recommendation in June 2007. The changes are the following: added further semantics to the description language, removed message constructs, operator overloading not supported, `PortType`s renamed to interfaces, and ports renamed to endpoints.
 
 # 2008
+### BPELscript
+[BPELscript](https://en.wikipedia.org/wiki/BPEL_script) is a language to specify [BPEL](https://en.wikipedia.org/wiki/BPEL) processes. It provides a compact syntax inspired by scripting languages such as [JavaScript](https://en.wikipedia.org/wiki/JavaScript) and [Ruby](https://en.wikipedia.org/wiki/Ruby_(programming_language)) and a full coverage of all features provided by BPEL.
+
 ### Planning Domain Definition Language 3.1 (PDDL 3.1)
 This was the official language of the deterministic track of the [6th](http://icaps-conference.org/ipc2008/) and [7th](http://www.plg.inf.uc3m.es/ipc2011-deterministic) IPC in 2008 and 2011 respectively. It introduced object-fluents (i.e. functions' range now could be not only numerical (integer or real), but it could be any object-type also). Thus PDDL 3.1 adapted the language even more to modern expectations with a syntactically seemingly small, but semantically quite significant change in expressiveness.
 
