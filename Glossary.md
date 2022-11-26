@@ -13,6 +13,9 @@
 ### [Dataflow](https://en.wikipedia.org/wiki/Dataflow)
 ### [Dataflow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram)
 
+# O
+### [Ontology](https://en.wikipedia.org/wiki/Ontology_(information_science))
+
 # P
 ### [Program synthesis](https://en.wikipedia.org/wiki/Program_synthesis)
 
