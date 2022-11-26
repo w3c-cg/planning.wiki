@@ -218,7 +218,7 @@ WSDL 2.0 became a W3C recommendation in June 2007. The changes are the following
 ### Planning Domain Definition Language (PDDL 3.1)
 This was the official language of the deterministic track of the [6th](http://icaps-conference.org/ipc2008/) and [7th](http://www.plg.inf.uc3m.es/ipc2011-deterministic) IPC in 2008 and 2011 respectively. It introduced object-fluents (i.e. functions' range now could be not only numerical (integer or real), but it could be any object-type also). Thus PDDL 3.1 adapted the language even more to modern expectations with a syntactically seemingly small, but semantically quite significant change in expressiveness.
 
-### SPARQL (1.0)
+### SPARQL Protocol and RDF Query Language (SPARQL 1.0)
 SPARQL (pronounced "sparkle" /ˈspɑːkəl/), a [recursive acronym](https://en.wikipedia.org/wiki/Recursive_acronym) for SPARQL Protocol and RDF Query Language) is an [RDF query language](https://en.wikipedia.org/wiki/RDF_query_language)—that is, a [semantic](https://en.wikipedia.org/wiki/Semantic_Query) [query language](https://en.wikipedia.org/wiki/Query_language) for [databases](https://en.wikipedia.org/wiki/Database)—able to retrieve and manipulate data stored in [Resource Description Framework (RDF)](https://en.wikipedia.org/wiki/Resource_Description_Framework) format. It was made a standard by the _RDF Data Access Working Group (DAWG)_ of the [World Wide Web Consortium](https://en.wikipedia.org/wiki/World_Wide_Web_Consortium), and is recognized as one of the key technologies of the [Semantic Web](https://en.wikipedia.org/wiki/Semantic_web). On 15 January 2008, SPARQL 1.0 was acknowledged by W3C as an official recommendation.
 
 # 2009
@@ -249,7 +249,7 @@ Multi-agent PDDL (MA-PDDL) is a minimalistic, modular extension of [PDDL 3.1](ht
 [TypeScript](https://en.wikipedia.org/wiki/TypeScript) is a [free and open source](https://en.wikipedia.org/wiki/Free_and_open_source) [programming language](https://en.wikipedia.org/wiki/Programming_language) developed and maintained by [Microsoft](https://en.wikipedia.org/wiki/Microsoft). It is a strict syntactical [superset](https://en.wikipedia.org/wiki/Superset) of [JavaScript](https://en.wikipedia.org/wiki/JavaScript) and adds optional [static typing](https://en.wikipedia.org/wiki/Static_typing) to the language. It is designed for the development of large applications and [transpiles](https://en.wikipedia.org/wiki/Source-to-source_compiler) to JavaScript. As it is a superset of JavaScript, existing JavaScript programs are also valid TypeScript programs.
 
 # 2013
-### SPARQL (1.1)
+### SPARQL Protocol and RDF Query Language (SPARQL 1.1)
 [SPARQL 1.1](https://en.wikipedia.org/wiki/SPARQL) was recommended by the W3C in March, 2013.
 
 # 2014
