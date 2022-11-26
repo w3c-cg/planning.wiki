@@ -11,7 +11,7 @@
 
 # D
 ### [Dataflow](https://en.wikipedia.org/wiki/Dataflow)
-### [Dataflow-diagram](https://en.wikipedia.org/wiki/Data-flow_diagram)
+### [Dataflow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram)
 
 # P
 ### [Program synthesis](https://en.wikipedia.org/wiki/Program_synthesis)
