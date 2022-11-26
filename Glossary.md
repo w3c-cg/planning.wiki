@@ -7,7 +7,7 @@
 # C
 ### [Control flow](https://en.wikipedia.org/wiki/Control_flow)
 ### [Control-flow diagram](https://en.wikipedia.org/wiki/Control-flow_diagram)
-### [Control-flow Graph](https://en.wikipedia.org/wiki/Control-flow_graph)
+### [Control-flow graph](https://en.wikipedia.org/wiki/Control-flow_graph)
 
 # D
 ### [Dataflow](https://en.wikipedia.org/wiki/Dataflow)
