@@ -4,6 +4,7 @@
 # B
 ### [Backward chaining](https://en.wikipedia.org/wiki/Backward_chaining)
 ### [Business process](https://en.wikipedia.org/wiki/Business_process)
+### [Business process modeling](https://en.wikipedia.org/wiki/Business_process_modeling)
 
 # C
 ### [Concurrency](https://en.wikipedia.org/wiki/Concurrency_(computer_science))
