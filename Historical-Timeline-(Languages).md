@@ -88,7 +88,7 @@ ECMAScript is commonly used for [client-side scripting](https://en.wikipedia.org
 [Ontology Inference Layer](https://en.wikipedia.org/wiki/Ontology_Inference_Layer) originated in Europe starting in 1997. OIL was developed by [Dieter Fensel](https://en.wikipedia.org/wiki/Dieter_Fensel), [Frank van Harmelen](https://en.wikipedia.org/wiki/Frank_van_Harmelen) ([Vrije Universiteit](https://en.wikipedia.org/wiki/Vrije_Universiteit), [Amsterdam](https://en.wikipedia.org/wiki/Amsterdam)) and [Ian Horrocks](https://en.wikipedia.org/wiki/Ian_Horrocks) ([University of Manchester](https://en.wikipedia.org/wiki/University_of_Manchester)) as part of the [IST](https://en.wikipedia.org/wiki/Information_Society_Technologies) OntoKnowledge project.
 
 # 1998
-### C++
+### C++ (98)
 The [C++ programming language](https://en.wikipedia.org/wiki/C%2B%2B) was initially standardized in 1998 as ISO/IEC 14882:1998.
 
 ### ECMAScript (2nd Edition)
