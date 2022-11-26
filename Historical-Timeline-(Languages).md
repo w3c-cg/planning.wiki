@@ -187,6 +187,9 @@ Probabilistic PDDL 1.0 (PPDDL) was the official language of the probabilistic tr
 [OWL](https://en.wikipedia.org/wiki/Web_Ontology_Language) became a formal [W3C recommendation](https://en.wikipedia.org/wiki/Web_standards) on February 10, 2004.
 
 # 2005
+### Web Services Choreography Description Language (WS-CDL)
+[Web service choreography](https://en.wikipedia.org/wiki/Service_choreography#Web_Service_Choreography) (WS-Choreography) is a specification by the [W3C](https://en.wikipedia.org/wiki/W3C) defining an [XML](https://en.wikipedia.org/wiki/XML)-based [business process modeling](https://en.wikipedia.org/wiki/Business_process_modeling) language that describes collaboration protocols of cooperating [Web Service](https://en.wikipedia.org/wiki/Web_Service) participants, in which services act as peers, and interactions may be long-lived and stateful.
+
 ### Web Service Semantics (WSDL-S)
 "The current WSDL standard operates at the syntactic level and lacks the semantic expressivity needed to represent the requirements and capabilities of Web Services. Semantics can improve software reuse and discovery, significantly facilitate composition of Web services and enable integration of legacy applications as part of business process integration. The Web Service Semantics document defines a mechanism to associate semantic annotations with Web services that are described using Web Service Description Language (WSDL)."
 
