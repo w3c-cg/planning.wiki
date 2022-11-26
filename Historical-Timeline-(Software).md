@@ -1,0 +1,26 @@
+# 1959
+### General Problem Solver
+[General Problem Solver](https://en.wikipedia.org/wiki/General_Problem_Solver) (GPS) is a [computer program](https://en.wikipedia.org/wiki/Computer_program) created in 1959 by [Herbert A. Simon](https://en.wikipedia.org/wiki/Herbert_A._Simon), [J. C. Shaw](https://en.wikipedia.org/wiki/Cliff_Shaw), and [Allen Newell](https://en.wikipedia.org/wiki/Allen_Newell) ([RAND Corporation](https://en.wikipedia.org/wiki/RAND_Corporation)) intended to work as a universal problem [solver](https://en.wikipedia.org/wiki/Solver_(computer_science)) machine.
+
+# 1971
+### Traverser
+Traverser (also called Graph Traverser 4 - GT4) was created during 1971-1972 in an undergraduate student project in Computer Studies at the University of Lancaster. It built on the work of Donald Michie and his colleagues at the Department of Machine Intelligence and Perception at the University of Edinburgh. Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
+
+# 1972
+### Interplan
+An early planning system whose search was directed by finding and debugging "approaches" that handled the goal structure underlying the problem. Interplan was created in 1972-1975 as part of Austin Tate's PhD, supervised by Professor Donald Michie at the Machine Intelligence Research Unit at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
+
+# 1975
+### Nonlin
+The original hierarchical task network, partial-order planner - used as the basis for text book descriptions of this type of technology (Russell & Norvig). Nonlin was created in 1975-1976 during the first year of the UK Science Research Council project entitled "Planning: a joint AI/OR Approach" whose Principal Investigator was Professor Bernard Meltzer. Austin Tate was the AI researcher on the project and Lesley Daniel was the Operational Research researcher. Nonlin continued to be developed in the 1982-3 period in joint work with Steve Vere at the NASA Jet Propulsion Laboratory (who created the DEVISER planner), and with Andrew Whiter at Systems Designers Ltd in the UK. Brian Drabble's Excalibur planner was built on Nonlin by adding a qualitative process reasoner. Writen in [POP-2](https://en.wikipedia.org/wiki/POP-2).
+# 1983
+### O-Plan
+An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". Plan representation based on the <I-N-OVA> model. Runnable as a Web Service. Written in [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp) with User Interface and Web Service elements in Java.
+
+# 1995
+### Graphplan
+[Graphplan](https://en.wikipedia.org/wiki/Graphplan) is an [algorithm](https://en.wikipedia.org/wiki/Algorithm) for [automated planning](https://en.wikipedia.org/wiki/Automated_planning) developed by [Avrim Blum](https://en.wikipedia.org/wiki/Avrim_Blum) and Merrick Furst in 1995. Graphplan takes as input a planning problem expressed in [STRIPS](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver) and produces, if one is possible, a sequence of operations for reaching a goal state.
+
+# 2000
+### I-X/I-Plan
+A portable cross-platform Java-based planning and collaboration support environment. Aid to multi-agent cooperative work and external services use. Plan representation based on the <I-N-C-A> conceptual model. Written in Java.
