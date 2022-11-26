@@ -20,7 +20,7 @@ An AI planning, execution, and plan repair system with extensive representations
 
 # 1988
 ### Excalibur
-Brian Drabble's Ph.D project Excalibur planner linked HTN planning methods with qualitative process reasoning. It was based partly on the [Nonlin](http://www.aiai.ed.ac.uk/project/nonlin/) hierarchical partial-order AI planning system, developed by [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) at the University of Edinburgh.
+Brian Drabble's Ph.D project Excalibur planner linked [HTN planning methods](https://en.wikipedia.org/wiki/Hierarchical_task_network) with qualitative process reasoning. It was based partly on the [Nonlin](http://www.aiai.ed.ac.uk/project/nonlin/) hierarchical partial-order AI planning system, developed by [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) at the University of Edinburgh.
 
 # 1995
 ### Graphplan
