@@ -110,7 +110,7 @@ The [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Servic
 Web Services Flow Language 1.0 (WSFL) was an [XML](https://en.wikipedia.org/wiki/XML) programming language proposed by [IBM](https://en.wikipedia.org/wiki/IBM) in 2001 for describing [Web services](https://en.wikipedia.org/wiki/Web_service) compositions. Language considered two types of compositions. The first type was for describing business processes as a collection of web services and the second was for describing interactions between partners. WSFL was proposed to be layered on top of [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language).
 
 ### XLANG
-[XLANG](http://xml.coverpages.org/XLANG-C-200106.html).
+"XLANG is a notation for the automation of business processes based on Web Services for the specification of message exchange behavior among participating Web Services. XLANG is expected to serve as the basis for automated protocol engines that can track the state of process instances and help enforce protocol correctness in message flows."
 
 # 2002
 ### DARPA Agent Markup Language + Ontology Inference Layer (DAML+OIL)
