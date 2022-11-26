@@ -38,7 +38,7 @@ The original hierarchical task network, partial-order planner - used as the basi
 
 # 1983
 ### O-Plan
-An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". Plan representation based on the <I-N-OVA> model. Runnable as a web service. Written in Common Lisp with User Interface and Web Service elements in Java.
+An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". Plan representation based on the <I-N-OVA> model. Runnable as a Web Service. Written in [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp) with User Interface and Web Service elements in Java.
 
 # 1986
 ### Event Calculus
