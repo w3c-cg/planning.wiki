@@ -112,7 +112,7 @@ JSON is a [language-independent](https://en.wikipedia.org/wiki/Language-independ
 
 [Douglas Crockford](https://en.wikipedia.org/wiki/Douglas_Crockford) originally specified the JSON format in the early 2000s. He and [Chip Morningstar](https://en.wikipedia.org/wiki/Chip_Morningstar) sent the first JSON message in April 2001.
 
-### Web Services Description Language 1.1 (WSDL 1.1)
+### Web Services Description Language (WSDL 1.1)
 The [Web Services Description Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language) (WSDL /ˈwɪz dəl/) is an [XML](https://en.wikipedia.org/wiki/XML)-based [interface description language](https://en.wikipedia.org/wiki/Interface_description_language) that is used for describing the functionality offered by a [web service](https://en.wikipedia.org/wiki/Web_service). The acronym is also used for any specific WSDL description of a web service (also referred to as a WSDL file), which provides a machine-readable description of how the service can be called, what parameters it expects, and what data structures it returns. Therefore, its purpose is roughly similar to that of a [type signature](https://en.wikipedia.org/wiki/Type_signature) in a programming language.
 
 ### Web Services Flow Language (WSFL)
@@ -132,10 +132,10 @@ DAML+OIL had its roots in three main languages - [DAML](https://en.wikipedia.org
 ### New Domain Definition Language (NDDL)
 New Domain Definition Language (NDDL) is [NASA](https://en.wikipedia.org/wiki/NASA)'s response to PDDL from around 2002. Its representation differs from PDDL in several respects: 1) it uses a variable/value representation (timelines/activities) rather than a [propositional](https://en.wikipedia.org/wiki/Propositional_calculus)/[first-order logic](https://en.wikipedia.org/wiki/First-order_logic), and 2) there is no concept of states or actions, only of intervals (activities) and constraints between those activities. In this respect, models in NDDL look more like schemas for [SAT](https://en.wikipedia.org/wiki/Boolean_satisfiability_problem) encodings of planning problems rather than PDDL models. Because of the mentioned differences planning and execution of plans (e.g. during critical space missions) may be more robust when using NDDL, but the correspondence to standard planning-problem representations other than PDDL may be much less intuitive than in case of PDDL.
 
-### Planning Domain Definition Language+ (PDDL+)
+### Planning Domain Definition Language (PDDL+)
 This extension of PDDL 2.1 from around 2002–2006 provides a more flexible model of continuous change through the use of autonomous processes and events. The key this extension provides is the ability to model the interaction between the agent's behaviour and changes that are initiated by the agent's environment. Processes run over time and have a continuous effect on numeric values. They are initiated and terminated either by the direct action of the agent or by events triggered in the environment. This 3-part structure is referred to as the start-process-stop model. Distinctions are made between logical and numeric states: transitions between logical states are assumed to be instantaneous whilst occupation of a given logical state can endure over time. Thus in PDDL+ continuous update expressions are restricted to occur only in process effects. Actions and events, which are instantaneous, are restricted to the expression of discrete change. This introduces the before mentioned 3-part modelling of periods of continuous change: (1) an action or event starts a period of continuous change on a numeric variable expressed by means of a process; (2) the process realizes the continuous change of the numeric variable; (3) an action or event finally stops the execution of the process and terminates its effect on the numeric variable. Comment: the goals of the plan might be achieved before an active process is stopped.
 
-### Planning Domain Definition Language 2.1 (PDDL 2.1)
+### Planning Domain Definition Language (PDDL 2.1)
 This was the official language of the 3rd IPC in 2002. It introduced numeric [fluents](https://en.wikipedia.org/wiki/Fluent_(artificial_intelligence)) (e.g. to model non-binary resources such as fuel-level, time, energy, distance, weight, ...), plan-metrics (to allow quantitative evaluation of plans, and not just goal-driven, but utility-driven planning, i.e. optimization, metric-minimization/maximization), and durative/continuous actions (which could have variable, non-discrete length, conditions and effects). Eventually PDDL 2.1 allowed the representation and solution of many more real-world problems than the original version of the language.
 
 # 2003
@@ -152,7 +152,7 @@ Ontology with Polymorphic Types (OPT) was a profound extension of PDDL 2.1 by [D
 ### Business Process Model and Notation (BPMN 1.0)
 [Business Process Model and Notation](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) (BPMN) is a [graphical representation](https://en.wikipedia.org/wiki/Information_visualization) for specifying [business processes](https://en.wikipedia.org/wiki/Business_process) in a [business process model](https://en.wikipedia.org/wiki/Business_process_modeling).
 
-### Planning Domain Definition Language 2.2 (PDDL 2.2)
+### Planning Domain Definition Language (PDDL 2.2)
 This was the official language of the deterministic track of the 4th IPC in 2004. It introduced derived predicates (to model the dependency of given facts from other facts, e.g. if A is reachable from B, and B is reachable from C, then A is reachable from C (transitivity)), and timed initial literals (to model exogenous events occurring at given time independently from plan-execution). Eventually PDDL 2.2 extended the language with a few important elements, but wasn't a radical evolution compared to PDDL 2.1 after PDDL 1.2.
 
 ### Probabilistic Planning Domain Definition Language (PPDDL 1.0)
@@ -171,35 +171,35 @@ Probabilistic PDDL 1.0 (PPDDL) was the official language of the probabilistic tr
 ### Abstract Plan Preparation Language (APPL)
 Abstract Plan Preparation Language (APPL) is a newer variant of NDDL from 2006, which is more abstract than most existing planning languages such as PDDL or NDDL. The goal of this language was to simplify the formal analysis and specification of planning problems that are intended for safety-critical applications such as power management or automated rendezvous in future manned spacecraft. APPL used the same concepts as NDDL with the extension of actions, and also some other concepts, but still its expressive power is much less than PDDL's (in hope of staying robust and formally verifiable).
 
-### Extensible Markup Language 1.1 (XML 1.1)
+### Extensible Markup Language (XML 1.1)
 [Extensible Markup Language](https://en.wikipedia.org/wiki/XML) (XML) is a [markup language](https://en.wikipedia.org/wiki/Markup_language) and [file format](https://en.wikipedia.org/wiki/File_format) for storing, transmitting, and reconstructing arbitrary data. It defines a set of rules for encoding [documents](https://en.wikipedia.org/wiki/Electronic_document) in a format that is both [human-readable](https://en.wikipedia.org/wiki/Human-readable_medium) and [machine-readable](https://en.wikipedia.org/wiki/Machine-readable_data).
 
-### Planning Domain Definition Language 3.0 (PDDL 3.0)
+### Planning Domain Definition Language (PDDL 3.0)
 This was the official language of the deterministic track of the [5th](http://zeus.ing.unibs.it/ipc-5) IPC in 2006. It introduced state-trajectory constraints (hard-constraints in form of [modal-logic](https://en.wikipedia.org/wiki/Modal_logic) expressions, which should be true for the state-trajectory produced during the execution of a plan, which is a solution of the given planning problem) and preferences (soft-constraints in form of logical expressions, similar to hard-constraints, but their satisfaction wasn't necessary, although it could be incorporated into the plan-metric e.g. to maximize the number of satisfied preferences, or to just measure the quality of a plan) to enable [preference-based planning](https://en.wikipedia.org/wiki/Preference-based_planning). Eventually PDDL 3.0 updated the expressiveness of the language to be able to cope with recent, important developments in planning.
 
 # 2007
-### Business Process Execution Language 2.0 (BPEL 2.0)
+### Business Process Execution Language (BPEL 2.0)
 The [Web Services Business Process Execution Language](https://en.wikipedia.org/wiki/Business_Process_Execution_Language) (WS-BPEL), commonly known as BPEL (Business Process Execution Language), is an [OASIS](https://en.wikipedia.org/wiki/OASIS_(organization)) standard executable language for specifying actions within [business processes](https://en.wikipedia.org/wiki/Business_process) with [web services](https://en.wikipedia.org/wiki/Web_service). Processes in BPEL export and import information by using web service interfaces exclusively.
 
-### Web Services Description Language 2.0 (WSDL 2.0)
+### Web Services Description Language (WSDL 2.0)
 WSDL 2.0 became a W3C recommendation in June 2007. The changes are the following: added further semantics to the description language, removed message constructs, operator overloading not supported, `PortType`s renamed to interfaces, and ports renamed to endpoints.
 
 # 2008
 ### BPELscript
 [BPELscript](https://en.wikipedia.org/wiki/BPEL_script) is a language to specify [BPEL](https://en.wikipedia.org/wiki/BPEL) processes. It provides a compact syntax inspired by scripting languages such as [JavaScript](https://en.wikipedia.org/wiki/JavaScript) and [Ruby](https://en.wikipedia.org/wiki/Ruby_(programming_language)) and a full coverage of all features provided by BPEL.
 
-### Planning Domain Definition Language 3.1 (PDDL 3.1)
+### Planning Domain Definition Language (PDDL 3.1)
 This was the official language of the deterministic track of the [6th](http://icaps-conference.org/ipc2008/) and [7th](http://www.plg.inf.uc3m.es/ipc2011-deterministic) IPC in 2008 and 2011 respectively. It introduced object-fluents (i.e. functions' range now could be not only numerical (integer or real), but it could be any object-type also). Thus PDDL 3.1 adapted the language even more to modern expectations with a syntactically seemingly small, but semantically quite significant change in expressiveness.
 
 # 2009
 ### ECMAScript (5th Edition)
 Adds "strict mode", a subset intended to provide more thorough error checking and avoid error-prone constructs. Clarifies many ambiguities in the 3rd edition specification, and accommodates behavior of real-world implementations that differed consistently from that specification. Adds some new features, such as getters and setters, library support for [JSON](https://en.wikipedia.org/wiki/JSON), and more complete [reflection](https://en.wikipedia.org/wiki/Reflection_(computer_science)) on object properties.
 
-### Web Ontology Language 2.0 (OWL 2)
+### Web Ontology Language (OWL 2)
 [OWL 2](https://en.wikipedia.org/wiki/Web_Ontology_Language) became a W3C recommendation in October 2009.
 
 # 2011
-### Business Process Model and Notation 2.0 (BPMN 2.0)
+### Business Process Model and Notation (BPMN 2.0)
 [Business Process Model and Notation](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) (BPMN) is a [graphical representation](https://en.wikipedia.org/wiki/Information_visualization) for specifying [business processes](https://en.wikipedia.org/wiki/Business_process) in a [business process model](https://en.wikipedia.org/wiki/Business_process_modeling).
 
 ### ECMAScript (5.1 Edition)
