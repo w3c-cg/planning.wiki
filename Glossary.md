@@ -16,5 +16,8 @@
 # P
 ### [Program synthesis](https://en.wikipedia.org/wiki/Program_synthesis)
 
+# S
+### [Solver](https://en.wikipedia.org/wiki/Solver)
+
 # W
 ### [Workflow](https://en.wikipedia.org/wiki/Workflow)
