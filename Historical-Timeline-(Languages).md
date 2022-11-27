@@ -42,7 +42,7 @@ In 1982, [Bjorne Stroustrup](https://en.wikipedia.org/wiki/Bjarne_Stroustrup) st
 [Interval Calculus](https://en.wikipedia.org/wiki/Allen%27s_interval_algebra), the first widely used formalization of temporal events, is invented by [James F. Allen](https://en.wikipedia.org/wiki/James_F._Allen_(computer_scientist)).
 
 # 1985
-### C++
+### C++ (Reference Manual)
 In 1985, the first edition of [The C++ Programming Language](https://en.wikipedia.org/wiki/The_C%2B%2B_Programming_Language) was released, which became the definitive reference for the language, as there was not yet an official standard. The first commercial implementation of C++ was released in October of the same year.
 
 # 1986
@@ -58,7 +58,7 @@ In [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligen
 In 1989, C++ 2.0 was released. New features in 2.0 included multiple inheritance, abstract classes, static member functions, [const member functions](https://en.wikipedia.org/wiki/Const_correctness), and protected members.
 
 # 1990
-### C++
+### C++ (Reference Manual)
 In 1990, _The Annotated C++ Reference Manual_ was published. This work became the basis for the future standard in 1998. Later feature additions included [templates](https://en.wikipedia.org/wiki/Template_(programming)), [exceptions](https://en.wikipedia.org/wiki/Exception_handling), [namespaces](https://en.wikipedia.org/wiki/Namespaces), new [casts](https://en.wikipedia.org/wiki/Cast_(computer_science)), and a [Boolean type](https://en.wikipedia.org/wiki/Boolean_datatype).
 
 # 1995
