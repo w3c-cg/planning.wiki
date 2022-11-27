@@ -19,6 +19,9 @@
 ### [Dataflow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram)
 ### [Domain-driven design](https://en.wikipedia.org/wiki/Domain-driven_design)
 
+# E
+### [Explainable artificial intelligence](https://en.wikipedia.org/wiki/Explainable_artificial_intelligence)
+
 # F
 ### [Forward chaining](https://en.wikipedia.org/wiki/Forward_chaining)
 
