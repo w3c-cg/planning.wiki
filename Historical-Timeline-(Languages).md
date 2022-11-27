@@ -136,6 +136,9 @@ Web Services Flow Language 1.0 (WSFL) was an [XML](https://en.wikipedia.org/wiki
 ### XLANG
 "XLANG is a notation for the automation of business processes based on Web Services for the specification of message exchange behavior among participating Web Services. XLANG is expected to serve as the basis for automated protocol engines that can track the state of process instances and help enforce protocol correctness in message flows."
 
+### YAML Ain't Markup Language (YAML)
+[YAML](https://en.wikipedia.org/wiki/YAML) (/ˈjæməl/) was first proposed by Clark Evans in 2001 who designed it together with Ingy döt Net and Oren Ben-Kiki. YAML is a [human-readable](https://en.wikipedia.org/wiki/Human-readable) [data-serialization language](https://en.wikipedia.org/wiki/Serialization). It is commonly used for [configuration files](https://en.wikipedia.org/wiki/Configuration_file) and in applications where data is being stored or transmitted. YAML targets many of the same communications applications as [Extensible Markup Language](https://en.wikipedia.org/wiki/Extensible_Markup_Language) (XML) but has a minimal syntax which intentionally differs from [SGML](https://en.wikipedia.org/wiki/SGML). It uses both [Python](https://en.wikipedia.org/wiki/Python_(programming_language))-style indentation to indicate nesting, and a more compact format that uses `[...]` for lists and `{...}` for maps thus [JSON](https://en.wikipedia.org/wiki/JSON) files are valid YAML 1.2.
+
 # 2002
 ### C#
 [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) was approved as an [international standard](https://en.wikipedia.org/wiki/International_standard) by [Ecma](https://en.wikipedia.org/wiki/Ecma_International) (ECMA-334) in 2002 and [ISO](https://en.wikipedia.org/wiki/International_Organization_for_Standardization)/[IEC](https://en.wikipedia.org/wiki/International_Electrotechnical_Commission) (ISO/IEC 23270) in 2003.
