@@ -9,24 +9,38 @@
 ### Traverser
 Traverser (also called Graph Traverser 4 - GT4) was created by [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate) during 1971-1972 in an undergraduate student project in Computer Studies at the University of Lancaster. It built on the work of Donald Michie and his colleagues at the Department of Machine Intelligence and Perception at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
 
-# 1972
+# 1973
+# HACKER
+A planner which uses a library of methods to create a plan and can debug failures to suggest fixes. Created by Gerry Sussman at the MIT AI Lab.
+
+# 1974
+### ABSTRIPS
+STRIPS with abstraction layers for activity representation. Earl Sacerdoti, SRI International and Stanford University.
+
 ### Interplan
 An early planning system whose search was directed by finding and debugging "approaches" that handled the goal structure underlying the problem. Interplan was created in 1972-1975 as part of [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate)'s PhD, supervised by Professor Donald Michie at the Machine Intelligence Research Unit at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
 
 # 1975
+# NOAH
+Nets of Action Hierarchies. An early AI planner using hierarchical activity representation. Used as part if an engineering task support assistant. Earl Sacerdoti, SRI International.
+
 ### Nonlin
-The original hierarchical task network, partial-order planner - used as the basis for text book descriptions of this type of technology (Russell & Norvig). Nonlin was created in 1975-1976 during the first year of the UK Science Research Council project entitled "Planning: a joint AI/OR Approach" whose Principal Investigator was Professor Bernard Meltzer. [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate) was the AI researcher on the project and Lesley Daniel was the Operational Research researcher. Nonlin continued to be developed in the 1982-3 period in joint work with Steve Vere at the NASA Jet Propulsion Laboratory (who created the DEVISER planner), and with Andrew Whiter at Systems Designers Ltd in the UK. Brian Drabble's Excalibur planner was built on Nonlin by adding a qualitative process reasoner. Writen in [POP-2](https://en.wikipedia.org/wiki/POP-2).
+An early hierarchical task network, partial-order planner - used as the basis for text book descriptions of this type of technology (Russell & Norvig). Nonlin was created in 1975-1976 at Department of Artificial Intelligence at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh) during the first year of the UK Science Research Council project entitled "Planning: a joint AI/OR Approach" whose Principal Investigator was Professor Bernard Meltzer. [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate) was the AI researcher on the project and Lesley Daniel was the Operational Research researcher. Nonlin continued to be developed in the 1982-3 period in discussions with Steve Vere at the NASA Jet Propulsion Laboratory (who created the DEVISER planner), and in joint work with Andrew Whiter at Systems Designers Ltd in the UK. Brian Drabble's Excalibur planner was built on Nonlin by adding a qualitative process reasoner. Writen in [POP-2](https://en.wikipedia.org/wiki/POP-2).
 
 # 1983
 ### Deviser
 "The 'Deviser III' automated spacecraft mission planner prototype can plan complete Voyager spacecraft operational sequences consisting of over 100 data capture goals, working 10-50 times faster than a human analyst. The planner generates a loop-free network of actions and events resembling a program evaluation and review technique chart. Actions, events, and inferences are the building blocks from which plans are assembled. It is noted that, for a very large spacecraft mission plan, the backtracking through remembered decision trees entailed by this artificial intelligence system can consume megabyte quantities of computer memory."
 
 ### O-Plan
-An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". Plan representation based on the &lt;I-N-OVA&gt; model. Runnable as a Web Service. Written in [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp) with User Interface and Web Service elements in [Java](https://en.wikipedia.org/wiki/Java_(programming_language)).
+An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". It was created at the Artificial Intelligence Applications Institute (AIAI) at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). O-Plan's representation uses the &lt;I-N-OVA&gt; model. Runnable as a Web Service. Written in [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp) with User Interface and Web Service elements in [Java](https://en.wikipedia.org/wiki/Java_(programming_language)).
+
+# 1985
+# SIPE
+SIPE (System for Interactive Planning and Execution Monitoring) planning system created by David Wilkins at SRI Internationsl.
 
 # 1988
 ### Excalibur
-Brian Drabble's Ph.D project Excalibur planner linked [HTN planning methods](https://en.wikipedia.org/wiki/Hierarchical_task_network) with qualitative process reasoning. It was based partly on the [Nonlin](http://www.aiai.ed.ac.uk/project/nonlin/) hierarchical partial-order AI planning system, developed by [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) at the University of Edinburgh.
+Brian Drabble's Ph.D project Excalibur planner linked [HTN planning methods](https://en.wikipedia.org/wiki/Hierarchical_task_network) with qualitative process reasoning. It was based partly on [Nonlin].
 
 # 1995
 ### Graphplan
@@ -34,7 +48,7 @@ Brian Drabble's Ph.D project Excalibur planner linked [HTN planning methods](htt
 
 # 2000
 ### I-X/I-Plan
-A portable cross-platform Java-based planning and collaboration support environment. Aid to multi-agent cooperative work and external services use. Plan representation based on the <I-N-C-A> conceptual model. Written in [Java](https://en.wikipedia.org/wiki/Java_(programming_language)).
+A portable cross-platform Java-based planning and collaboration support environment. It was created at the Artificial Intelligence Applications Institute (AIAI) at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). Aid to multi-agent cooperative work and external services use. Plan representation based on the &lt;I-N-C-A&gt; conceptual model. Written in [Java](https://en.wikipedia.org/wiki/Java_(programming_language)).
 
 # 2015
 ### Lightweight Automated Planning Toolkit (LAPKT)
