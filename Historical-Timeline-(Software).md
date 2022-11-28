@@ -36,6 +36,10 @@ Brian Drabble's Ph.D project Excalibur planner linked [HTN planning methods](htt
 ### I-X/I-Plan
 A portable cross-platform Java-based planning and collaboration support environment. Aid to multi-agent cooperative work and external services use. Plan representation based on the <I-N-C-A> conceptual model. Written in [Java](https://en.wikipedia.org/wiki/Java_(programming_language)).
 
+# 2015
+### Lightweight Automated Planning Toolkit (LAPKT)
+The [Lightweight Automated Planning Toolkit](https://github.com/LAPKT-dev/LAPKT-public) (LAPKT) separates search engines from the data structures used to represent planning tasks. This second component receives the name of 'interface' since it is indeed the interface that provides the search model to be solved.
+
 # 2018
 ### Tarski
-Tarski is a framework for the specification, modeling and manipulation of [AI planning](https://en.wikipedia.org/wiki/Automated_planning_and_scheduling) problems. Tarski is written in [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) and includes parsers for major modeling languages (e.g., [PDDL](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language), [FSTRIPS](https://dl.acm.org/citation.cfm?id=566359), [RDDL](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language#RDDL)), along with modules to perform other common tasks such as logical transformations, reachability analysis, grounding of first-order representations and problem reformulations.
+[Tarski](https://github.com/aig-upf/tarski) is a framework for the specification, modeling and manipulation of [AI planning](https://en.wikipedia.org/wiki/Automated_planning_and_scheduling) problems. Tarski is written in [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) and includes parsers for major modeling languages (e.g., [PDDL](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language), [FSTRIPS](https://dl.acm.org/citation.cfm?id=566359), [RDDL](https://en.wikipedia.org/wiki/Planning_Domain_Definition_Language#RDDL)), along with modules to perform other common tasks such as logical transformations, reachability analysis, grounding of first-order representations and problem reformulations.
