@@ -1,3 +1,7 @@
+Many reviews of AI planning technology have been written. Some are listed here.
+
+AI Planning: Systems and Techniques, James Hendler, Austin Tate, and Mark Drummond, AI Magazine Volume 11 Number 2 (1990), AI Magazine Volume 11 Number 2 (1990) [PDF](https://ojs.aaai.org/index.php/aimagazine/article/download/833/751)
+
 # 1959
 ### General Problem Solver
 [General Problem Solver](https://en.wikipedia.org/wiki/General_Problem_Solver) (GPS) is a [computer program](https://en.wikipedia.org/wiki/Computer_program) created in 1959 by [Herbert A. Simon](https://en.wikipedia.org/wiki/Herbert_A._Simon), [J. C. Shaw](https://en.wikipedia.org/wiki/Cliff_Shaw), and [Allen Newell](https://en.wikipedia.org/wiki/Allen_Newell) ([RAND Corporation](https://en.wikipedia.org/wiki/RAND_Corporation)) intended to work as a universal problem [solver](https://en.wikipedia.org/wiki/Solver_(computer_science)) machine.
