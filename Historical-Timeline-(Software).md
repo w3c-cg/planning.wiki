@@ -1,6 +1,6 @@
 Many reviews of AI planning technology have been written. Some are listed here.
 
-AI Planning: Systems and Techniques, James Hendler, Austin Tate, and Mark Drummond, AI Magazine Volume 11 Number 2 (1990), AI Magazine Volume 11 Number 2 (1990) [PDF](https://ojs.aaai.org/index.php/aimagazine/article/download/833/751)
+AI Planning: Systems and Techniques, James Hendler, Austin Tate, and Mark Drummond, AI Magazine Volume 11 Number 2 (1990) - [PDF Document](https://ojs.aaai.org/index.php/aimagazine/article/download/833/751).
 
 # 1959
 ### General Problem Solver
