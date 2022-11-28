@@ -50,6 +50,10 @@ Brian Drabble's Ph.D project Excalibur planner linked [HTN planning methods](htt
 ### Graphplan
 [Graphplan](https://en.wikipedia.org/wiki/Graphplan) is an [algorithm](https://en.wikipedia.org/wiki/Algorithm) for [automated planning](https://en.wikipedia.org/wiki/Automated_planning) developed by [Avrim Blum](https://en.wikipedia.org/wiki/Avrim_Blum) and Merrick Furst in 1995. Graphplan takes as input a planning problem expressed in [STRIPS](https://en.wikipedia.org/wiki/Stanford_Research_Institute_Problem_Solver) and produces, if one is possible, a sequence of operations for reaching a goal state.
 
+# 1999
+### SHOP
+Simple Hierarchical Ordered Planner. Built by Dana Nau and his team at the University of Maryland.
+
 # 2000
 ### I-X/I-Plan
 A portable cross-platform Java-based planning and collaboration support environment. It was created at the Artificial Intelligence Applications Institute (AIAI) at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). Aid to multi-agent cooperative work and external services use. Plan representation based on the &lt;I-N-C-A&gt; conceptual model. Written in [Java](https://en.wikipedia.org/wiki/Java_(programming_language)).
