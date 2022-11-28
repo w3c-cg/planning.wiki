@@ -10,7 +10,7 @@
 Traverser (also called Graph Traverser 4 - GT4) was created by [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate) during 1971-1972 in an undergraduate student project in Computer Studies at the University of Lancaster. It built on the work of Donald Michie and his colleagues at the Department of Machine Intelligence and Perception at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
 
 # 1973
-# HACKER
+### HACKER
 A planner which uses a library of methods to create a plan and can debug failures to suggest fixes. Created by Gerry Sussman at the MIT AI Lab.
 
 # 1974
@@ -21,7 +21,7 @@ STRIPS with abstraction layers for activity representation. Earl Sacerdoti, SRI 
 An early planning system whose search was directed by finding and debugging "approaches" that handled the goal structure underlying the problem. Interplan was created in 1972-1975 as part of [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate)'s PhD, supervised by Professor Donald Michie at the Machine Intelligence Research Unit at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). Written in [POP-2](https://en.wikipedia.org/wiki/POP-2).
 
 # 1975
-# NOAH
+### NOAH
 Nets of Action Hierarchies. An early AI planner using hierarchical activity representation. Used as part if an engineering task support assistant. Earl Sacerdoti, SRI International.
 
 ### Nonlin
@@ -35,7 +35,7 @@ An early hierarchical task network, partial-order planner - used as the basis fo
 An AI planning, execution, and plan repair system with extensive representations for temporal, resource and other constraints, support for plan execution monitoring and plan repair "on-the-fly". It was created at the Artificial Intelligence Applications Institute (AIAI) at the [University of Edinburgh](https://en.wikipedia.org/wiki/University_of_Edinburgh). O-Plan's representation uses the &lt;I-N-OVA&gt; model. Runnable as a Web Service. Written in [Common Lisp](https://en.wikipedia.org/wiki/Common_Lisp) with User Interface and Web Service elements in [Java](https://en.wikipedia.org/wiki/Java_(programming_language)).
 
 # 1985
-# SIPE
+### SIPE
 SIPE (System for Interactive Planning and Execution Monitoring) planning system created by David Wilkins at SRI Internationsl.
 
 # 1988
