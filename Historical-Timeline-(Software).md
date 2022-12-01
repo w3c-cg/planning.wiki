@@ -40,7 +40,7 @@ An AI planning, execution, and plan repair system with extensive representations
 
 # 1985
 ### SIPE
-SIPE (System for Interactive Planning and Execution Monitoring) planning system created by David Wilkins at SRI Internationsl.
+SIPE (System for Interactive Planning and Execution Monitoring) planning system created by David Wilkins at SRI International.
 
 # 1988
 ### Excalibur
