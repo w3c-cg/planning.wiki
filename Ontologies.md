@@ -7,7 +7,7 @@ This ontology intends to represent control flows: activation, branching, decisio
 # [Descriptions and Situations](http://ontologydesignpatterns.org/wiki/Ontology:DOLCE%2BDnS_Ultralite)
 The Descriptions and Situations ontology (DnS) is based on the distinction peculiar to philosophy between flux, the flow of events in history, and logos, the human discourse about them, the “intentionality”.
 
-# [DOLCE](http://www.loa.istc.cnr.it/dolce/overview.html)
+# [Descriptive Ontology for Linguistic and Cognitive Engineering](http://www.loa.istc.cnr.it/dolce/overview.html)
 DOLCE is a foundational ontology developed and maintained by the [ISTC-CNR Laboratory for Applied Ontology ](http://www.loa.istc.cnr.it/). It was originally developed within the [WonderWeb project ](http://cordis.europa.eu/fetch?ACTION=D&CALLER=PROJ_IST&RCN=60325)and was conceived as the first module of the WonderWeb Foundational Ontologies Library (WFOL) together with OCHRE and BFO. DOLCE has remained stable after its first release in 2002/2003. It is formally specified in first-order logic (FOL); its consistency has been proved by Oliver Kutz and Till Mossakowski.
 
 # [Dublin Core](https://www.dublincore.org/specifications/dublin-core/)
@@ -38,6 +38,9 @@ The Publishing Workflow Ontology (PWO) is a simple ontology for describing the s
 
 # [Semantic Web Services Ontology](https://www.w3.org/Submission/SWSF-SWSO/)
 The Semantic Web Services Ontology (SWSO) is expressed in two forms: FLOWS, the First-order Logic Ontology for Web Services; and ROWS, the Rules Ontology for Web Services, produced by a systematic translation of FLOWS axioms into the SWSL-Rules language. FLOWS has been specified in SWSL-FOL, the first-order logic language developed by SWSO's sister SWSL effort.
+
+# [Semantics Utilised for Process management within and between EnteRprises](http://projects.kmi.open.ac.uk/super/)
+The project SUPER (Semantics Utilised for Process management within and between EnteRprises) has a goal of the definition of ontologies for Semantic Business Process Management (SBPM), but these ontologies can be reused in diverse environments. Part of this project is to define an Upper Process Ontology (UPO) that ties together all other SUPER ontologies. The results of the project SUPER include the UPO and a set of ontologies for processes and organizations. Most of the ontologies are written in [WSML](https://en.wikipedia.org/wiki/Web_Services_Modeling_Language), and some are also written in [OCML](https://en.wikipedia.org/wiki/Open_Configuration_and_Management_Layer).
 
 # [Web Services Modeling Ontology](https://www.w3.org/Submission/WSMO/)
 The potential to achieve dynamic, scalable and cost-effective infrastructure for electronic transactions in business and public administration has driven recent research efforts towards so-called Semantic Web services, that is enriching Web services with machine-processable semantics. Supporting this goal, the Web Service Modeling Ontology (WSMO) provides a conceptual framework and a formal language for semantically describing all relevant aspects of Web services in order to facilitate the automation of discovering, combining and invoking electronic services over the Web.
