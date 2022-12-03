@@ -44,6 +44,7 @@
 ### [Partial-order planning](https://en.wikipedia.org/wiki/Partial-order_planning)
 ### [Partially observable Markov decision process](https://en.wikipedia.org/wiki/Partially_observable_Markov_decision_process)
 ### [Preference-based planning](https://en.wikipedia.org/wiki/Preference-based_planning)
+### [Process ontology](https://en.wikipedia.org/wiki/Process_ontology)
 ### [Program synthesis](https://en.wikipedia.org/wiki/Program_synthesis)
 ### [Propositional satisfiability](https://en.wikipedia.org/wiki/Propositional_satisfiability)
 
