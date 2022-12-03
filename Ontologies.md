@@ -1,6 +1,9 @@
 # [Basic Plan](http://ontologydesignpatterns.org/wiki/Submissions:BasicPlan)
 This content ontology design patterns represents plans descriptions and their executions. It is defined by combining and expanding other CPs: basic plans description, basic plans execution, and object role. Expansion involves the partial clone of ontology elements from DOLCE Ultra Lite and Plans Lite ontologies.
 
+# [Control Flow](http://ontologydesignpatterns.org/wiki/Submissions:Controlflow)
+This ontology intends to represent control flows: activation, branching, decisions, concurrency, etc.
+
 # [Dublin Core](https://www.dublincore.org/specifications/dublin-core/)
 The original Dublin Core™ of thirteen (later fifteen) elements was first published in the [report of a workshop in 1995](http://www.dlib.org/dlib/July95/07weibel.html). In 1998, this was formalized in the Internet Engineering Task Force standard [RFC 5791](https://www.ietf.org/rfc/rfc2413.txt), and [discussions began](https://www.niso.org/niso-io/2016/12/metadata-through-pages-information-standards-quarterly) about making it a standard of the (US) National Information Standards Organization (NISO). The European Committee for Standardization (CEN) published the Dublin Core Metadata Element Set as [CWA 13874](https://web.archive.org/web/20030313200229/http://www.cenorm.be/isss/cwa_download_area/cwa13874.pdf). The element set was then published as the US standard ANSI/NISO Z39.85-2001 and as an international standard, ISO 15836-2003. The most recent updates of these standards are [RFC 5791 (2010)](https://tools.ietf.org/html/rfc5791), [Z39-85-2012](https://groups.niso.org/apps/group_public/download.php/10258/Z39-85-2012_dublin_core.pdf), and [ISO 15836-1:2017](https://www.iso.org/standard/71339.html). [ISO 15836 Part 2](https://www.iso.org/standard/71341.html), covering several dozen properties and classes that have been added to DCMI namespaces since 1999, was published in 2019.
 
@@ -17,6 +20,9 @@ The main scientific publication is Implementation-independent function reuse [[1
 
 # [Media Ontology](https://www.w3.org/ns/ma-ont#)
 The Ontology for Media Resources 1.0 describes a core vocabulary of properties and a set of mappings between different metadata formats of media resources hat describe media resources published on the Web (as opposed to local archives, museums, or other non-web related and non-shared collections of media resources). The purpose of these mappings is to provide metadata representations that describe the characteristics and behavior of media resources in an interoperable manner, thereby enabling different applications to share and reuse these metadata.
+
+# [Plans Lite](https://web.archive.org/web/20090914145134/http://wiki.loa-cnr.it/index.php/LoaWiki:Plans)
+The Plans module includes concepts and relations for modelling plans, tasks, roles, executions, etc., as a plugin to the DOLite+ library.
 
 # [Provenance Ontology](https://www.w3.org/ns/prov-o#)
 The PROV Ontology (PROV-O) expresses the PROV Data Model [[PROV-DM](https://www.w3.org/TR/prov-o/#bib-PROV-DM)] using the OWL2 Web Ontology Language (OWL2) [[OWL2-OVERVIEW](https://www.w3.org/TR/prov-o/#bib-OWL2-OVERVIEW)]. It provides a set of classes, properties, and restrictions that can be used to represent and interchange provenance information generated in different systems and under different contexts. It can also be specialized to create new classes and properties to model provenance information for different applications and domains. The [PROV Document Overview](http://www.w3.org/TR/2012/WD-prov-overview-20121211/) describes the overall state of PROV, and should be read before other PROV documents.
