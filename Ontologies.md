@@ -20,6 +20,9 @@ Starting in 2002, DCMI grew into the role of "de facto" standards agency by main
 
 In addition to these semantic specifications, DCMI working groups have developed specifications on other topics of relevance to metadata, such as encoding syntaxes, usage guidelines, and metadata models. In the rapidly evolving environment of the World Wide Web, most of these specifications have been superseded over time, sometimes after influencing subsequent work by other technical communities, notably the World Wide Web Consortium.
 
+# [Event Ontology (EVO)](http://o4dh.com/event-ontology)
+EVO aims to propose a model to represent historical events and a tool to encode them using the W3C standards for publishing data on the Semantic Web. The model defines events in relation to agents, locations, time, cause and consequence and aligns with CIDOC-CRM, the authoritative upper ontology for the domain of cultural heritage, which, in fact, is far too complex to use and not entirely suited for the representation of historical events. The objective was to propose a tool-assisted method on how to organize and represent this important domain. To achieve this, we combined insights from terminology work as defined by the latest version of ISO 1087 and A.I. models of representing descriptive knowledge concerning the objects of the domain. Our contention is that this novel approach has a lot to offer to diverse communities of scholars and practitioners in Digital Humanities and Ontology Engineering in need of tool to publish the term in a particular domain both as human-readable ontology-based dictionaries and machine-tractable Semantic web compliant ontologies.
+
 # [Function Ontology](https://fno.io/spec/)
 The Function Ontology provides a way to semantically declare and describe implementation-independent functions, and their relations to related concepts such as parameters, outputs, related problems, algorithms, mappings to concrete implementations, and executions.
 
