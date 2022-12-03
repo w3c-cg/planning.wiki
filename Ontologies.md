@@ -21,6 +21,9 @@ The Ontology for Media Resources 1.0 describes a core vocabulary of properties a
 # [Provenance Ontology](https://www.w3.org/ns/prov-o#)
 The PROV Ontology (PROV-O) expresses the PROV Data Model [[PROV-DM](https://www.w3.org/TR/prov-o/#bib-PROV-DM)] using the OWL2 Web Ontology Language (OWL2) [[OWL2-OVERVIEW](https://www.w3.org/TR/prov-o/#bib-OWL2-OVERVIEW)]. It provides a set of classes, properties, and restrictions that can be used to represent and interchange provenance information generated in different systems and under different contexts. It can also be specialized to create new classes and properties to model provenance information for different applications and domains. The [PROV Document Overview](http://www.w3.org/TR/2012/WD-prov-overview-20121211/) describes the overall state of PROV, and should be read before other PROV documents.
 
+# [Publishing Workflow Ontology](https://sparontologies.github.io/pwo/current/pwo.html)
+The Publishing Workflow Ontology (PWO) is a simple ontology for describing the steps in the workflow associated with the publication of a document or other publication entity.
+
 # [Semantic Web Services Ontology](https://www.w3.org/Submission/SWSF-SWSO/)
 The Semantic Web Services Ontology (SWSO) is expressed in two forms: FLOWS, the First-order Logic Ontology for Web Services; and ROWS, the Rules Ontology for Web Services, produced by a systematic translation of FLOWS axioms into the SWSL-Rules language. FLOWS has been specified in SWSL-FOL, the first-order logic language developed by SWSO's sister SWSL effort.
 
