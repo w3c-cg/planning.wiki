@@ -1,4 +1,3 @@
-# Ontologies
 ### [Function Ontology](https://fno.io/spec/)
 This document discusses the Function Ontology: a way to semantically declare and describe implementation-independent functions, and their relations to related concepts such as parameters, outputs, related problems, algorithms, mappings to concrete implementations, and executions.
 
