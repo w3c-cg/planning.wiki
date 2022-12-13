@@ -61,6 +61,9 @@ The PROV Ontology (PROV-O) expresses the PROV Data Model [[PROV-DM](https://www.
 # [Publishing Workflow Ontology (PWO)](https://sparontologies.github.io/pwo/current/pwo.html)
 The Publishing Workflow Ontology (PWO) is a simple ontology for describing the steps in the workflow associated with the publication of a document or other publication entity.
 
+# [Reasonable Ontology Templates (OTTR)](https://ottr.xyz/)
+Reasonable Ontology Templates (OTTR) is a language with supporting tools for representing and instantiating RDF graph and OWL ontology modelling patterns. It is designed to improve the efficiency and quality of building, using, and maintaining knowledge bases.
+
 # [Semantic Web Services Ontology (SWSO)](https://www.w3.org/Submission/SWSF-SWSO/)
 The Semantic Web Services Ontology (SWSO) is expressed in two forms: FLOWS, the First-order Logic Ontology for Web Services; and ROWS, the Rules Ontology for Web Services, produced by a systematic translation of FLOWS axioms into the SWSL-Rules language. FLOWS has been specified in SWSL-FOL, the first-order logic language developed by SWSO's sister SWSL effort.
 
